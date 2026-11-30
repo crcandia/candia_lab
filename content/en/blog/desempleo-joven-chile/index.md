@@ -1,23 +1,23 @@
 ---
-title: "Unemployment reached 10% in Chile. Which age groups drove the increase?"
+title: "6 in 10 of Chile’s additional unemployed were aged 15 to 34"
 date: "2026-11-30"
 authors:
   - admin
-summary: "People aged 15 to 34 accounted for 61% of the net increase in unemployment. The group with the steepest rise in its rate did not add the most people."
+summary: "Unemployment rose by about 62,000 people among ages 25 to 34, compared with 41,000 among ages 15 to 24, even though the younger group saw the bigger rise in its rate."
 tags:
   - Labor Markets
 translationKey: "desempleo-joven-chile"
 ---
 
-When unemployment in Chile hit 10%, one figure stood out: **one in four people aged 15 to 24 in the labor force were unemployed**. A year earlier, it was one in five. No age group we compared saw a steeper rise in its rate. Did people under 25 also account for the biggest increase in the number of people unemployed?
-
-![Unemployment rates by age. The rate for ages 15 to 24 rose from 20.4% in August–October 2025 to 25.4% in the same quarter of 2026.](grafico.svg)
-
-Count people and the order changes. From August–October 2025 to the same quarter of 2026, the number of unemployed 15- to 24-year-olds rose by about 41,000. Among 25- to 34-year-olds it rose by about 62,000, more than in any other age group, even though their rate climbed less. Their labor force was more than three times as large.
+Chile had about 170,000 more unemployed people than a year earlier. **People aged 15 to 34 accounted for 103,000 of that net increase: six in ten.** Between August–October 2025 and the same quarter of 2026, the national unemployment rate rose from 8.4% to 10%.
 
 ![Net increase in unemployment by age: 41,000 aged 15 to 24, 62,000 aged 25 to 34, 55,000 aged 35 to 54 and 11,000 aged 55 or older.](saldo-por-edad.svg)
 
-Together, the two groups accounted for **103,000 of the net increase of 170,000 unemployed people: six in ten**. Unemployment was most common among people under 25 in the labor force. The headcount tells you that the biggest increase in the number of people unemployed came in the next age group.
+The two age groups tell different stories. Unemployment among people aged 15 to 24 rose from 20.4% to 25.4% of the labor force, the largest jump in the rate. Yet the number of unemployed people rose by **about 62,000 among ages 25 to 34**, compared with **41,000 among ages 15 to 24**.
+
+![Unemployment rates by age. The rate for ages 15 to 24 rose from 20.4% in August–October 2025 to 25.4% in the same quarter of 2026.](grafico.svg)
+
+The labor force aged 25 to 34 was more than three times as large. Even with a smaller rise in its rate, this group saw the largest increase in the number of unemployed people among the age groups compared.
 
 The survey compares two snapshots. It does not track who lost a job, who found one in the meantime, or why unemployment rose.
 
