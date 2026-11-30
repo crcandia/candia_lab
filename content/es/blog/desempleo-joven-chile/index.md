@@ -1,32 +1,32 @@
 ---
-title: "Chile sumó 103 mil desocupados menores de 35. La mayoría ya había trabajado."
+title: "El desempleo juvenil volvió al nivel de la pandemia en Chile"
 date: "2026-11-30"
 authors:
   - admin
-summary: "Nueve de cada diez desocupados adicionales de 15 a 34 años ya habían trabajado. También creció el grupo que llevaba meses buscando empleo."
+summary: "La tasa entre los 15 y 24 años llegó al 25,4%. El alza del último año entre los menores de 35 se concentró en quienes ya habían trabajado."
 tags:
   - Mercado Laboral
 translationKey: "desempleo-joven-chile"
 ---
 
-Conseguir la primera pega suele llevarse la atención cuando sube el desempleo juvenil. Los datos de este año invitan a mirar también lo que pasa entre un trabajo y el siguiente. Entre agosto y octubre de 2026, Chile tenía **103 mil desocupados más de 15 a 34 años** que en el mismo trimestre de 2025. Cerca de **94.500 ya habían trabajado**. Unos 9 mil buscaban su primer empleo.
+En Chile, **uno de cada cuatro jóvenes de 15 a 24 años que trabajaba o buscaba trabajo estaba desocupado** entre agosto y octubre de 2026. La tasa llegó al **25,4%**, la misma que en esos meses de 2020, en plena pandemia.
 
-El tramo de **25 a 34 años** registró el mayor aumento: 62 mil desocupados adicionales. Entre los 15 y 24 años se sumaron 41 mil. Los dos grupos reunieron seis de cada diez desocupados adicionales del país.
+El alza del último año se entiende mejor si ampliamos la mirada hasta los 34 años. En ese grupo había **103 mil desocupados más** que en los mismos meses de 2025. Cerca de **94.500 ya habían trabajado**, frente a unos 9 mil que buscaban su primer empleo. El mayor aumento se dio entre los 25 y los 34 años, con 62 mil desocupados adicionales. En conjunto, los menores de 35 explicaron seis de cada diez desocupados adicionales del país.
 
 ![Aumento neto de la desocupación por edad entre 2025 y 2026: 41 mil de 15 a 24 años, 62 mil de 25 a 34, 55 mil de 35 a 54 y 11 mil de 55 o más.](saldo-por-edad.svg)
 
-## La búsqueda que sigue abierta
+## Volver a trabajar
 
-La encuesta permite mirar cuánto tiempo llevan buscando quienes siguen sin empleo. Entre los 15 y 34 años que ya habían trabajado, unas **169 mil personas** declararon en 2025 que habían empezado su búsqueda al menos tres meses antes. En 2026 eran **230 mil**. Esa diferencia, de unas 61 mil personas, muestra que también creció el grupo que llevaba meses buscando.
+La encuesta permite mirar más allá de cuántas personas estaban sin empleo. Entre los 15 y los 34 años que ya habían trabajado, unas **169 mil personas** llevaban al menos tres meses buscando en 2025. Un año después eran **230 mil**. Son unas **61 mil personas más** que, al momento de responder, seguían buscando después de varios meses.
 
-La cifra ayuda a ubicar el problema, pero todavía falta saber dónde se produce el atasco. Si están terminando más contratos, hay que mirar en qué sectores se concentran esas salidas. Si lo que se ha vuelto más lento es encontrar el siguiente empleo, importa saber qué vacantes se abren y cuántas personas logran volver a trabajar. La distinción cambia la respuesta: evitar que la gente pierda su empleo requiere medidas distintas a ayudarla a encontrar el siguiente.
+Una política de primer empleo puede ayudar a quienes todavía no han trabajado. Pero deja fuera a buena parte de quienes explican el alza: personas con experiencia laboral que necesitan encontrar el siguiente puesto.
 
-Las vacantes de entrada merecen un seguimiento propio. Una posibilidad es que la IA reduzca la necesidad de contratar para algunas tareas que antes hacían quienes recién llegaban. Para examinar esa hipótesis, los [avisos que analiza el sistema SABE de SENCE](https://sence.gob.cl/sites/default/files/sabe_informe_2026_tercer_trimestre.pdf) ofrecen un punto de partida: mirar si, dentro de una misma ocupación, pierden terreno los avisos que aceptan poca experiencia.
+## Dónde se puede estar trabando la vuelta
 
-## El punto de referencia de 2020
+Puede haber más personas saliendo de un trabajo, menos entrando a uno nuevo, o ambas cosas. Si se están perdiendo más empleos, interesa saber en qué sectores y tipos de contrato se concentran las salidas. Si han caído las contrataciones, hay que mirar qué puestos se están abriendo y a quiénes están dejando fuera. La encuesta nos dice quiénes siguen buscando. Para distinguir esas dos explicaciones hay que observar también los movimientos entre empleo y desempleo.
 
-El grupo de 15 a 34 años explicó el **61%** del alza nacional en 2026 y el **30%** en el mismo trimestre de 2020. Entre los menores de 25, ambas tasas redondeaban a 25,4%, aunque en 2026 había 186 mil jóvenes desocupados frente a 161 mil en 2020. Esa comparación da escala al momento actual. Para entender qué lo está provocando, conviene seguir el camino que hace cada persona entre un empleo y el siguiente.
+La IA abre una pregunta concreta para ese análisis. Si las empresas automatizan tareas que antes daban a quienes recién entraban, podrían ofrecer menos vacantes para personas con poca experiencia. Los [avisos que analiza SABE, del SENCE](https://sence.gob.cl/sites/default/files/sabe_informe_2026_tercer_trimestre.pdf), permiten examinar si, dentro de una misma ocupación, se están reduciendo esos puestos. Para saber si la IA explica alguna parte del cambio haría falta además medir dónde se está adoptando.
 
-![Dos barras en la misma escala muestran 161 mil desocupados de 634 mil jóvenes activos en 2020 y 186 mil de 732 mil en 2026.](misma-tasa.svg)
+El 25,4% dice cuán extendido está el desempleo entre los más jóvenes. Los datos del último año dicen dónde conviene mirar primero: qué pasa después de que alguien que ya trabajó vuelve a buscar, y qué posibilidades tiene de encontrar otro empleo.
 
-**Fuente y método.** Cálculos con [microdatos de la Encuesta Nacional de Empleo](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion) y el factor de expansión calibrado del INE. Se compara agosto a octubre de cada año. «Ya habían trabajado» corresponde a la categoría de cesantes. El tiempo de búsqueda es la diferencia en meses calendario entre el inicio declarado y el mes de encuesta, entre quienes reportaron una fecha válida. Mide búsquedas aún abiertas al momento de la encuesta, no cuánto se demora en total una persona en encontrar empleo. Las diferencias entre años son saldos de dos encuestas. Cifras nacionales en el [boletín 337](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-337.pdf).
+**Fuente y método.** Cálculos con [microdatos de la Encuesta Nacional de Empleo](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion) y el factor de expansión calibrado del INE. Se compara agosto a octubre de cada año. Las tasas de 2020 y 2026 para el grupo de 15 a 24 años coinciden al redondear a un decimal. «Ya habían trabajado» corresponde a la categoría de cesantes. El tiempo de búsqueda es la diferencia en meses calendario entre el inicio declarado y el mes de encuesta, entre quienes reportaron una fecha válida. Mide búsquedas abiertas al momento de la encuesta, no el tiempo total que tarda una persona en encontrar empleo. Las diferencias entre años comparan grupos en dos encuestas, no siguen a las mismas personas. Las cifras nacionales están en el [boletín 337 del INE](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-337.pdf).
