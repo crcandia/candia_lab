@@ -17,6 +17,10 @@ What happened in 2020 offers a clue. Compared with the same quarter in 2019, you
 
 In 2020, **634,000** young people were working or looking for work, about **223,000 fewer** than in 2019. The rate rose as it was calculated over a much smaller group. By 2026, that group numbered **732,000**. That was nearly 100,000 more young people than in 2020. That’s the difference behind the same 25.4%.
 
+Both bars use the same scale and include everyone working or looking for work. In each bar, the dark section represents 25.4% of the total.
+
+![Two bars on the same scale compare the labor force aged 15 to 24: 161,000 unemployed out of 634,000 in 2020 and 186,000 out of 732,000 in 2026.](misma-tasa.svg)
+
 ## The latest rise was concentrated among people under 35
 
 Now compare that quarter with 2025. Chile had about 170,000 more unemployed people. **Six in ten were aged 15 to 34.** In 2020, unemployment had increased by more nationwide, but that age group accounted for three in ten of the increase.

@@ -17,6 +17,10 @@ La pista está en lo que ocurrió en 2020. Respecto del mismo trimestre de 2019,
 
 En 2020, el grupo de jóvenes que trabajaba o buscaba trabajo se redujo a **634 mil**, unos **223 mil menos** que en 2019. La tasa subió al calcularse sobre un grupo mucho más pequeño. En 2026, ese grupo era de **732 mil**. Eran casi 100 mil jóvenes más que en 2020. Esa es la diferencia detrás del mismo 25,4%.
 
+Las barras muestran a quienes trabajan o buscan trabajo. Están dibujadas en la misma escala: en ambas, el tramo oscuro representa el 25,4% del total.
+
+![Dos barras a escala comparan la fuerza de trabajo de 15 a 24 años: en 2020, 161 mil desocupados de un total de 634 mil. En 2026, 186 mil de un total de 732 mil.](misma-tasa.svg)
+
 ## El alza reciente se concentró antes de los 35
 
 Miremos ahora lo que pasó desde 2025. En el mismo trimestre, Chile sumó cerca de 170 mil personas desocupadas. **Seis de cada diez tenían entre 15 y 34 años.** En 2020, aunque el país sumó más desocupados en total, ese grupo explicó tres de cada diez del aumento.

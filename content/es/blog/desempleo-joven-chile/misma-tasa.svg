@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 376" role="img" aria-labelledby="title desc"><title id="title">Mismo porcentaje, más desocupados</title><desc id="desc">La fuerza de trabajo pasó de 634 mil a 732 mil jóvenes. Los desocupados subieron de 161 mil a 186 mil.</desc><rect width="640" height="376" rx="14" fill="#f6f8fb"/><g font-family="system-ui, sans-serif">
+<text x="26.0" y="43" font-size="29" font-weight="720" fill="#1f364b" text-anchor="start">Mismo porcentaje, más desocupados</text>
+<text x="26.0" y="73" font-size="19" font-weight="400" fill="#456174" text-anchor="start">Chile · 15 a 24 años · agosto a octubre</text>
+<text x="26.0" y="151" font-size="24" font-weight="720" fill="#1f364b" text-anchor="start">2020</text>
+<text x="522.9" y="151" font-size="19" font-weight="600" fill="#456174" text-anchor="end">634 mil en total</text>
+<rect x="26" y="164" width="496.9" height="43" rx="4" fill="#cfdde7"/>
+<path d="M 152.4 164 H 30 Q 26 164 26 168 V 203 Q 26 207 30 207 H 152.4 Z" fill="#22687c"/>
+<text x="89.2" y="192" font-size="21" font-weight="720" fill="#fff" text-anchor="middle">161 mil</text>
+<text x="26.0" y="252" font-size="24" font-weight="720" fill="#1f364b" text-anchor="start">2026</text>
+<text x="600.0" y="252" font-size="19" font-weight="600" fill="#456174" text-anchor="end">732 mil en total</text>
+<rect x="26" y="265" width="574.0" height="43" rx="4" fill="#cfdde7"/>
+<path d="M 171.7 265 H 30 Q 26 265 26 269 V 304 Q 26 308 30 308 H 171.7 Z" fill="#22687c"/>
+<text x="98.9" y="293" font-size="21" font-weight="720" fill="#fff" text-anchor="middle">186 mil</text>
+<rect x="26" y="99" width="17" height="17" rx="2" fill="#22687c"/>
+<rect x="290" y="99" width="17" height="17" rx="2" fill="#cfdde7"/>
+<text x="51.0" y="113" font-size="17" font-weight="400" fill="#1f364b" text-anchor="start">Sin trabajo y buscándolo</text>
+<text x="315.0" y="113" font-size="17" font-weight="400" fill="#1f364b" text-anchor="start">Con trabajo</text>
+<text x="26.0" y="343" font-size="15" font-weight="400" fill="#456174" text-anchor="start">Fuente: INE, Encuesta Nacional de Empleo.</text>
+<text x="613.0" y="360" font-size="14" font-weight="500" fill="#456174" text-anchor="end">Cristian Candia, Ph.D.</text>
+</g></svg>
