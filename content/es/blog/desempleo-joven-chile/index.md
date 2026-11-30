@@ -9,7 +9,9 @@ tags:
 translationKey: "desempleo-joven-chile"
 ---
 
-En Chile, **uno de cada cuatro jóvenes de 15 a 24 años que trabajaba o buscaba trabajo estaba desocupado** entre agosto y octubre de 2026. La tasa llegó al **25,4%**, la misma que en esos meses de 2020, en plena pandemia.
+En Chile, **uno de cada cuatro jóvenes de 15 a 24 años que trabajaba o buscaba trabajo estaba desocupado** entre agosto y octubre de 2026. La tasa llegó al **25,4%**, la misma que en esos meses de 2020, en plena pandemia. En 2021 había bajado al 17,3%. Se mantuvo cerca del 20% durante los cuatro años siguientes, antes de subir cinco puntos en un año.
+
+![Tasa de desocupación de 15 a 24 años, agosto a octubre. En 2019 era 18,4%, subió a 25,4% en 2020, bajó a 17,3% en 2021 y volvió a 25,4% en 2026, desde 20,4% en 2025.](tasa-joven-historica.svg)
 
 El alza del último año se entiende mejor si ampliamos la mirada hasta los 34 años. En ese grupo había **103 mil desocupados más** que en los mismos meses de 2025. Cerca de **94.500 ya habían trabajado**, frente a unos 9 mil que buscaban su primer empleo. El mayor aumento se dio entre los 25 y los 34 años, con 62 mil desocupados adicionales. En conjunto, los menores de 35 explicaron seis de cada diez desocupados adicionales del país.
 

@@ -9,7 +9,9 @@ tags:
 translationKey: "desempleo-joven-chile"
 ---
 
-In Chile, **one in four people aged 15 to 24 who were working or looking for work were unemployed** from August to October 2026. The rate reached **25.4%**, the same as in those months of 2020, during the pandemic.
+In Chile, **one in four people aged 15 to 24 who were working or looking for work were unemployed** from August to October 2026. The rate reached **25.4%**, the same as in those months of 2020, during the pandemic. It fell to 17.3% in 2021 and stayed close to 20% over the next four years, before rising five points in a single year.
+
+![Unemployment rate ages 15 to 24, August to October. It rose from 18.4% in 2019 to 25.4% in 2020, fell to 17.3% in 2021, and returned to 25.4% in 2026, up from 20.4% in 2025.](tasa-joven-historica.svg)
 
 Looking at people up to age 34 helps explain who accounted for the rise over the past year. Chile had **103,000 more unemployed people aged 15 to 34** than in the same months of 2025. About **94,500 had worked before**, compared with about 9,000 looking for a first job. The biggest increase was among 25- to 34-year-olds, with 62,000 more unemployed people. Together, the two age groups accounted for six in ten of the additional unemployed nationwide.
 
