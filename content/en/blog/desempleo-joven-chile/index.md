@@ -9,13 +9,13 @@ tags:
 translationKey: "desempleo-joven-chile"
 ---
 
-In 2020, the unemployment rate among Chileans aged 15 to 24 jumped from 18.4% to 25.4%. A rise that sharp might suggest tens of thousands more young people looking for work. Between August–October 2019 and the same quarter in 2020, the estimated increase was just **3,600 people**. Over that period, **223,000 fewer young people were working or looking for work**. The rate had risen among a much smaller group.
+In Chile, **161,000 people aged 15 to 24** were out of work and looking for a job between August and October 2020. Six years later, in the same quarter, there were **186,000**. The unemployment rates in both periods round to **25.4%**.
 
-Six years later, the chart is back at **25.4%**. This time, nearly **25,000 more young people were out of work and looking for a job** than in that quarter of the pandemic.
+What happened in 2020 offers a clue. Compared with the same quarter in 2019, youth unemployment jumped from 18.4% to 25.4%, while the number of unemployed young people rose by about 3,600. To understand that jump, you also have to count the people who had jobs.
 
 ![Unemployment rate for ages 15 to 24 in Chile, August to October each year from 2010 to 2026. The rate was 25.4% in 2020 and 2026.](serie-2010-2026.svg)
 
-Here’s how the numbers fit together. In 2020, about 634,000 people aged 15 to 24 were working or looking for work. In 2026, the figure was 732,000. The 25.4% rate corresponds to **161,000 unemployed people** in the first group. The same rounded rate corresponds to **186,000** in the second.
+In 2020, **634,000** young people were working or looking for work, about **223,000 fewer** than in 2019. The rate rose as it was calculated over a much smaller group. By 2026, that group numbered **732,000**. That was nearly 100,000 more young people than in 2020. That’s the difference behind the same 25.4%.
 
 ## The latest rise was concentrated among people under 35
 

@@ -9,13 +9,13 @@ tags:
 translationKey: "desempleo-joven-chile"
 ---
 
-En 2020, el desempleo entre los 15 y 24 años saltó del 18,4% al 25,4%. Con un salto así, uno esperaría encontrar decenas de miles de jóvenes más buscando trabajo. Al comparar agosto a octubre de 2019 y 2020, el aumento estimado fue de apenas **3.600 personas**. En ese mismo lapso, había **223 mil jóvenes menos trabajando o buscando trabajo**. La tasa había subido sobre un grupo mucho más chico.
+En Chile, entre agosto y octubre de 2020, **161 mil jóvenes de 15 a 24 años** estaban sin trabajo y buscándolo. Seis años después, en el mismo trimestre, eran **186 mil**. Las dos estimaciones dan la misma tasa de desempleo al redondear: **25,4%**.
 
-Seis años después, el gráfico vuelve a marcar **25,4%**. Esta vez hay casi **25 mil jóvenes más sin trabajo y buscándolo** que en ese trimestre de la pandemia.
+La pista está en lo que ocurrió en 2020. Respecto del mismo trimestre de 2019, la tasa juvenil saltó del 18,4% al 25,4%, mientras que el número de desocupados aumentó en unas 3.600 personas. Para entender ese salto hay que contar también a quienes tenían trabajo.
 
 ![Tasa de desocupación de 15 a 24 años en Chile, agosto a octubre de cada año entre 2010 y 2026. En 2020 y 2026 fue de 25,4%.](serie-2010-2026.svg)
 
-La cuenta ayuda a entender la diferencia. En 2020 había 634 mil personas de esa edad trabajando o buscando trabajo. En 2026 eran 732 mil. El 25,4% del primer grupo equivale a **161 mil desocupados**. El mismo porcentaje, redondeado, en el segundo equivale a **186 mil**.
+En 2020, el grupo de jóvenes que trabajaba o buscaba trabajo se redujo a **634 mil**, unos **223 mil menos** que en 2019. La tasa subió al calcularse sobre un grupo mucho más pequeño. En 2026, ese grupo era de **732 mil**. Eran casi 100 mil jóvenes más que en 2020. Esa es la diferencia detrás del mismo 25,4%.
 
 ## El alza reciente se concentró antes de los 35
 
