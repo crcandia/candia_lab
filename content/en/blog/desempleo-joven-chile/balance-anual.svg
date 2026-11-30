@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="378" viewBox="0 0 480 378" role="img">
+<title>Thousands of people</title>
+<rect width="480" height="378" fill="white"/>
+<rect x="7" y="11" width="466" height="61" rx="7" fill="#eaf6f8"/>
+<text x="20" y="30" fill="#25384a" font-size="16" font-weight="700" font-family="Arial,sans-serif" text-anchor="start">Between inactivity and unemployment</text>
+<text x="460" y="30" fill="#007683" font-size="16" font-weight="700" font-family="Arial,sans-serif" text-anchor="end">+109.9</text>
+<line x1="26.0" y1="55" x2="454.0" y2="55" stroke="#cedae4" stroke-width="1" />
+<line x1="142.73" y1="46" x2="142.73" y2="64" stroke="#6f8497" stroke-width="1" stroke-dasharray="2 2"/>
+<line x1="289.86" y1="55" x2="426.7" y2="55" stroke="#007683" stroke-width="3" />
+<line x1="289.86" y1="51" x2="289.86" y2="59" stroke="#007683" stroke-width="2" />
+<line x1="426.7" y1="51" x2="426.7" y2="59" stroke="#007683" stroke-width="2" />
+<circle cx="356.57" cy="55" r="5.5" fill="#007683" stroke="white" stroke-width="1.5"/>
+<text x="20" y="98" fill="#25384a" font-size="16" font-weight="700" font-family="Arial,sans-serif" text-anchor="start">Between employment and unemployment</text>
+<text x="460" y="98" fill="#405b82" font-size="16" font-weight="700" font-family="Arial,sans-serif" text-anchor="end">+0.3</text>
+<line x1="26.0" y1="123" x2="454.0" y2="123" stroke="#cedae4" stroke-width="1" />
+<line x1="142.73" y1="114" x2="142.73" y2="132" stroke="#6f8497" stroke-width="1" stroke-dasharray="2 2"/>
+<line x1="62.31" y1="123" x2="222.0" y2="123" stroke="#405b82" stroke-width="3" />
+<line x1="62.31" y1="119" x2="62.31" y2="127" stroke="#405b82" stroke-width="2" />
+<line x1="222.0" y1="119" x2="222.0" y2="127" stroke="#405b82" stroke-width="2" />
+<circle cx="143.34" cy="123" r="5.5" fill="#405b82" stroke="white" stroke-width="1.5"/>
+<text x="20" y="166" fill="#25384a" font-size="16" font-weight="700" font-family="Arial,sans-serif" text-anchor="start">Population-size adjustment</text>
+<text x="460" y="166" fill="#405b82" font-size="16" font-weight="700" font-family="Arial,sans-serif" text-anchor="end">−6.8</text>
+<line x1="26.0" y1="191" x2="454.0" y2="191" stroke="#cedae4" stroke-width="1" />
+<line x1="142.73" y1="182" x2="142.73" y2="200" stroke="#6f8497" stroke-width="1" stroke-dasharray="2 2"/>
+<line x1="94.11" y1="191" x2="168.09" y2="191" stroke="#405b82" stroke-width="3" />
+<line x1="94.11" y1="187" x2="94.11" y2="195" stroke="#405b82" stroke-width="2" />
+<line x1="168.09" y1="187" x2="168.09" y2="195" stroke="#405b82" stroke-width="2" />
+<circle cx="129.59" cy="191" r="5.5" fill="#405b82" stroke="white" stroke-width="1.5"/>
+<line x1="18" y1="215" x2="462" y2="215" stroke="#cfd9e1" stroke-width="1" />
+<text x="20" y="234" fill="#25384a" font-size="16" font-weight="700" font-family="Arial,sans-serif" text-anchor="start">Total increase observed</text>
+<text x="460" y="234" fill="#405b82" font-size="16" font-weight="700" font-family="Arial,sans-serif" text-anchor="end">+103.5</text>
+<line x1="26.0" y1="259" x2="454.0" y2="259" stroke="#cedae4" stroke-width="1" />
+<line x1="142.73" y1="250" x2="142.73" y2="268" stroke="#6f8497" stroke-width="1" stroke-dasharray="2 2"/>
+<line x1="264.4" y1="259" x2="436.7" y2="259" stroke="#405b82" stroke-width="3" />
+<line x1="264.4" y1="255" x2="264.4" y2="263" stroke="#405b82" stroke-width="2" />
+<line x1="436.7" y1="255" x2="436.7" y2="263" stroke="#405b82" stroke-width="2" />
+<circle cx="344.04" cy="259" r="5.5" fill="#405b82" stroke="white" stroke-width="1.5"/>
+<text x="45.45" y="286" fill="#25384a" font-size="13" font-weight="400" font-family="Arial,sans-serif" text-anchor="middle">−50</text>
+<text x="142.73" y="286" fill="#25384a" font-size="13" font-weight="400" font-family="Arial,sans-serif" text-anchor="middle">0</text>
+<text x="240.0" y="286" fill="#25384a" font-size="13" font-weight="400" font-family="Arial,sans-serif" text-anchor="middle">50</text>
+<text x="337.27" y="286" fill="#25384a" font-size="13" font-weight="400" font-family="Arial,sans-serif" text-anchor="middle">100</text>
+<text x="434.55" y="286" fill="#25384a" font-size="13" font-weight="400" font-family="Arial,sans-serif" text-anchor="middle">150</text>
+<text x="240" y="309" fill="#25384a" font-size="15" font-weight="700" font-family="Arial,sans-serif" text-anchor="middle">Thousands of people</text>
+<text x="20" y="341" fill="#25384a" font-size="13" font-weight="400" font-family="Arial,sans-serif" text-anchor="start">Lines show approximate 95% confidence intervals.</text>
+<text x="20" y="363" fill="#516478" font-size="11" font-weight="400" font-family="Arial,sans-serif" text-anchor="start">Source: INE’s National Employment Survey.</text>
+<text x="460" y="363" fill="#516478" font-size="11" font-weight="400" font-family="Arial,sans-serif" text-anchor="end">Cristian Candia, Ph.D.</text>
+</svg>
