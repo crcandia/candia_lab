@@ -3,28 +3,30 @@ title: "Chile’s youth unemployment rate matched 2020, with nearly 25,000 more 
 date: "2026-11-30"
 authors:
   - admin
-summary: "Among 15- to 24-year-olds, unemployment returned to 25.4%, the rate recorded in August–October 2020. People aged 15 to 34 accounted for six in ten of the increase from 2025."
+summary: "Unemployment among 15- to 24-year-olds returned to 25.4%. Comparing the pandemic and the latest increase shows why it matters how many people are looking for work."
 tags:
   - Labor Markets
 translationKey: "desempleo-joven-chile"
 ---
 
-In Chile, unemployment among 15- to 24-year-olds reached **25.4%** in August–October 2026. Rounded to one decimal place, that is the same rate as in that quarter of 2020. Behind the percentage is a difference: **161,000** young people were out of work and looking for a job then. In 2026, there were **186,000**.
+In 2020, the unemployment rate among Chileans aged 15 to 24 jumped from 18.4% to 25.4%. A rise that sharp might suggest tens of thousands more young people looking for work. Between August–October 2019 and the same quarter in 2020, the estimated increase was just **3,600 people**. Over that period, **223,000 fewer young people were working or looking for work**. The rate had risen among a much smaller group.
+
+Six years later, the chart is back at **25.4%**. This time, nearly **25,000 more young people were out of work and looking for a job** than in that quarter of the pandemic.
 
 ![Unemployment rate for ages 15 to 24 in Chile, August to October each year from 2010 to 2026. The rate was 25.4% in 2020 and 2026.](serie-2010-2026.svg)
 
-How can the same rate mean nearly 25,000 more people out of work? In that quarter of 2020, 634,000 young people were working or looking for work. In 2026, there were 732,000. The same share of a larger labor force means more people looking for a job.
+Here’s how the numbers fit together. In 2020, about 634,000 people aged 15 to 24 were working or looking for work. In 2026, the figure was 732,000. The 25.4% rate corresponds to **161,000 unemployed people** in the first group. The same rounded rate corresponds to **186,000** in the second.
 
-## Six in ten of the additional unemployed were under 35
+## The latest rise was concentrated among people under 35
 
-Compared with the same quarter of 2025, Chile had **170,000 more unemployed people**, of whom **103,000 were aged 15 to 34**. That was the largest estimated year-over-year increase in this age group across August–October quarters since 2010. In that quarter of 2020, the national increase was larger, but people aged 15 to 34 accounted for **30%** of it. In 2026, they accounted for **61%**.
+Now compare that quarter with 2025. Chile had about 170,000 more unemployed people. **Six in ten were aged 15 to 34.** In 2020, unemployment had increased by more nationwide, but that age group accounted for three in ten of the increase.
 
 ![Net increase in unemployment by age between 2025 and 2026: 41,000 aged 15 to 24, 62,000 aged 25 to 34, 55,000 aged 35 to 54 and 11,000 aged 55 or older.](saldo-por-edad.svg)
 
-The rate rose most among 15- to 24-year-olds, from 20.4% to 25.4%. But the labor force aged 25 to 34 is more than three times as large. That group saw the largest rise in the number of people out of work: **62,000**, compared with **41,000** among those under 25.
+The longest bar belongs to **25- to 34-year-olds**, with 62,000 more people out of work. The rate rose more among those under 25, but they had 41,000 more people out of work. The older group’s labor force was more than three times as large. Together, the two groups accounted for an increase of around 103,000 unemployed people, the largest estimated year-over-year increase for those ages across August–October quarters since 2010.
 
-## What is happening to entry-level jobs?
+## Where do people get their first experience?
 
-If employers automate tasks they used to give new hires, they may open fewer positions where people can learn the job. One way to look for early signs in Chile is to compare vacancies requiring little experience with those requiring more, across occupations where AI can take on different shares of the work. [SENCE’s SABE system](https://sence.gob.cl/sites/default/files/sabe_informe_2026_tercer_trimestre.pdf) tracks job ads and experience requirements. The question goes beyond the next hire: [where will firms find the experienced people they need?](/blog/de-donde-saldran-los-expertos/)
+These figures raise a question for people trying to get a foothold in the labor market: which jobs are still open to applicants with little experience? If employers start giving AI tasks they used to assign to new hires, we might see it first in those ads. One way to investigate this in Chile is to compare, within each occupation, how postings open to less experienced applicants change relative to those that ask for more. [SENCE’s SABE system](https://sence.gob.cl/sites/default/files/sabe_informe_2026_tercer_trimestre.pdf) tracks experience requirements in job ads. That is the start of another story: [where will people get the experience those employers will eventually need?](/blog/de-donde-saldran-los-expertos/)
 
-**Source and method.** Calculations use [National Employment Survey microdata](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion) and INE’s calibrated population weights. Historical comparisons use the August–October rolling quarter of each year from 2010 to 2026. The figures are survey estimates for each quarter, and differences are net changes. See [INE bulletin 337](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-337.pdf) for the latest national figures.
+**Source and method.** Calculations use [National Employment Survey microdata](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion) and INE’s calibrated population weights. We compare August to October of each year from 2010 to 2026. Each figure estimates the number unemployed in that quarter. Differences are net changes between estimates. See [INE bulletin 337](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-337.pdf) for the latest national figures.
