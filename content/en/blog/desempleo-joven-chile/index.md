@@ -1,36 +1,34 @@
 ---
-title: "Chile’s youth unemployment rate matched 2020, with nearly 25,000 more out of work"
+title: "Unemployment rose by 103,000 among Chileans under 35. Most had worked before."
 date: "2026-11-30"
 authors:
   - admin
-summary: "Unemployment among 15- to 24-year-olds returned to 25.4%. Comparing the pandemic and the latest increase shows why it matters how many people are looking for work."
+summary: "The largest increase was among people aged 25 to 34. Most had already worked. What is making it harder to find another job?"
 tags:
   - Labor Markets
 translationKey: "desempleo-joven-chile"
 ---
 
-In Chile, **161,000 people aged 15 to 24** were out of work and looking for a job between August and October 2020. Six years later, in the same quarter, there were **186,000**. The unemployment rates in both periods round to **25.4%**.
-
-What happened in 2020 offers a clue. Compared with the same quarter in 2019, youth unemployment jumped from 18.4% to 25.4%, while the number of unemployed young people rose by about 3,600. To understand that jump, you also have to count the people who had jobs.
-
-![Unemployment rate for ages 15 to 24 in Chile, August to October each year from 2010 to 2026. The rate was 25.4% in 2020 and 2026.](serie-2010-2026.svg)
-
-In 2020, **634,000** young people were working or looking for work, about **223,000 fewer** than in 2019. The rate rose as it was calculated over a much smaller group. By 2026, that group numbered **732,000**. That was nearly 100,000 more young people than in 2020. That’s the difference behind the same 25.4%.
-
-Both bars use the same scale and include everyone working or looking for work. In each bar, the dark section represents 25.4% of the total.
-
-![Two bars on the same scale compare the labor force aged 15 to 24: 161,000 unemployed out of 634,000 in 2020 and 186,000 out of 732,000 in 2026.](misma-tasa.svg)
-
-## The latest rise was concentrated among people under 35
-
-Now compare that quarter with 2025. Chile had about 170,000 more unemployed people. **Six in ten were aged 15 to 34.** In 2020, unemployment had increased by more nationwide, but that age group accounted for three in ten of the increase.
+In Chile, **103,000 more people aged 15 to 34 were out of work and looking for a job** in August–October 2026 than in the same quarter a year earlier. They accounted for six in ten of the additional unemployed nationwide. The biggest increase was among **25- to 34-year-olds**, with 62,000 more people looking for work.
 
 ![Net increase in unemployment by age between 2025 and 2026: 41,000 aged 15 to 24, 62,000 aged 25 to 34, 55,000 aged 35 to 54 and 11,000 aged 55 or older.](saldo-por-edad.svg)
 
-The longest bar belongs to **25- to 34-year-olds**, with 62,000 more people out of work. The rate rose more among those under 25, but they had 41,000 more people out of work. The older group’s labor force was more than three times as large. Together, the two groups accounted for an increase of around 103,000 unemployed people, the largest estimated year-over-year increase for those ages across August–October quarters since 2010.
+## For many, the challenge is finding another job
 
-## Where do people get their first experience?
+Of the nearly 498,000 unemployed people aged 15 to 34 in 2026, **about 417,000 had worked before**. The distinction is especially clear at ages 25 to 34, where nine in ten unemployed people had previous work experience. A policy focused exclusively on first jobs would miss many of the people now looking for work.
 
-These figures raise a question for people trying to get a foothold in the labor market: which jobs are still open to applicants with little experience? If employers start giving AI tasks they used to assign to new hires, we might see it first in those ads. One way to investigate this in Chile is to compare, within each occupation, how postings open to less experienced applicants change relative to those that ask for more. [SENCE’s SABE system](https://sence.gob.cl/sites/default/files/sabe_informe_2026_tercer_trimestre.pdf) tracks experience requirements in job ads. That is the start of another story: [where will people get the experience those employers will eventually need?](/blog/de-donde-saldran-los-expertos/)
+The rise was also concentrated among people who had worked before. At ages 15 to 34, the survey estimates **94,500 more unemployed people with previous work experience**, compared with **9,000 more first-time job seekers**. These are differences between two survey snapshots. They are not counts of people who lost their jobs.
 
-**Source and method.** Calculations use [National Employment Survey microdata](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion) and INE’s calibrated population weights. We compare August to October of each year from 2010 to 2026. Each figure estimates the number unemployed in that quarter. Differences are net changes between estimates. See [INE bulletin 337](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-337.pdf) for the latest national figures.
+What could be going on? If hiring slowed, we might see fewer vacancies or longer searches. If more people left jobs, we would want to know which industries and contracts accounted for those exits. The survey shows who was out of work in each quarter. Telling these explanations apart requires looking at flows into and out of employment, not just the net change.
+
+## First jobs raise a separate question
+
+AI could change the kind of work people do when entering an occupation. If employers automate tasks they used to give new hires, they might open fewer positions for people with little experience. One place to look for early signs is [the job postings tracked by SENCE’s SABE system](https://sence.gob.cl/sites/default/files/sabe_informe_2026_tercer_trimestre.pdf): within occupations, have low-experience postings fallen more where tasks are easier to automate? That comparison could show where to investigate before attributing the rise in unemployment to AI.
+
+## How 2020 compares
+
+People aged 15 to 34 accounted for **61% of the increase** in unemployment in 2026 and **30% in the same quarter of 2020**. Nationwide unemployment rose more in 2020, but the increase was less concentrated in this age group. Among those under 25, both quarters’ unemployment rates round to 25.4%. That meant 186,000 people out of work and looking for a job in 2026, compared with 161,000 in 2020.
+
+![Two bars on the same scale show 161,000 unemployed out of 634,000 people aged 15 to 24 in the labor force in 2020 and 186,000 out of 732,000 in 2026.](misma-tasa.svg)
+
+**Source and method.** Calculations use [National Employment Survey microdata](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion) and INE’s calibrated population weights. Comparisons use the August–October quarter. Previously employed job seekers are those classified by INE as `cesantes`. Figures estimate the number of people in each quarter, and differences are net changes rather than individual transitions. See [INE bulletin 337](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-337.pdf) for the national figures.
