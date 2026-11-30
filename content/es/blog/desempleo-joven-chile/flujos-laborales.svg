@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="374" viewBox="0 0 480 374" role="img">
+<title>Cambio entre 2025 y 2026 (puntos porcentuales)</title>
+<rect width="480" height="374" fill="white"/>
+<text x="20" y="29" fill="#25384a" font-size="17" font-weight="700" font-family="Arial,sans-serif" text-anchor="start">De empleo a desempleo</text>
+<text x="20" y="51" fill="#25384a" font-size="14" font-weight="400" font-family="Arial,sans-serif" text-anchor="start">2025: 4,3%   →   2026: 4,9%</text>
+<line x1="36" y1="72" x2="444" y2="72" stroke="#d4dfe8" stroke-width="1" />
+<line x1="240" y1="61" x2="240" y2="83" stroke="#6f8497" stroke-width="1" stroke-dasharray="2 2"/>
+<line x1="233.87" y1="72" x2="290.57" y2="72" stroke="#405b82" stroke-width="3" />
+<line x1="233.87" y1="68" x2="233.87" y2="76" stroke="#405b82" stroke-width="2" />
+<line x1="290.57" y1="68" x2="290.57" y2="76" stroke="#405b82" stroke-width="2" />
+<circle cx="262.22" cy="72" r="5.5" fill="#405b82" stroke="white" stroke-width="1.5"/>
+<text x="20" y="121" fill="#25384a" font-size="17" font-weight="700" font-family="Arial,sans-serif" text-anchor="start">De desempleo a empleo</text>
+<text x="20" y="143" fill="#25384a" font-size="14" font-weight="400" font-family="Arial,sans-serif" text-anchor="start">2025: 34,7%   →   2026: 35,0%</text>
+<line x1="36" y1="164" x2="444" y2="164" stroke="#d4dfe8" stroke-width="1" />
+<line x1="240" y1="153" x2="240" y2="175" stroke="#6f8497" stroke-width="1" stroke-dasharray="2 2"/>
+<line x1="65.89" y1="164" x2="432.17" y2="164" stroke="#405b82" stroke-width="3" />
+<line x1="65.89" y1="160" x2="65.89" y2="168" stroke="#405b82" stroke-width="2" />
+<line x1="432.17" y1="160" x2="432.17" y2="168" stroke="#405b82" stroke-width="2" />
+<circle cx="249.03" cy="164" r="5.5" fill="#405b82" stroke="white" stroke-width="1.5"/>
+<rect x="8" y="192" width="464" height="79" rx="7" fill="#eaf6f8"/>
+<text x="20" y="213" fill="#25384a" font-size="17" font-weight="700" font-family="Arial,sans-serif" text-anchor="start">De fuera de la fuerza laboral a desempleo</text>
+<text x="20" y="235" fill="#25384a" font-size="14" font-weight="400" font-family="Arial,sans-serif" text-anchor="start">2025: 4,8%   →   2026: 6,2%</text>
+<line x1="36" y1="256" x2="444" y2="256" stroke="#d4dfe8" stroke-width="1" />
+<line x1="240" y1="245" x2="240" y2="267" stroke="#6f8497" stroke-width="1" stroke-dasharray="2 2"/>
+<line x1="251.5" y1="256" x2="318.88" y2="256" stroke="#007683" stroke-width="3" />
+<line x1="251.5" y1="252" x2="251.5" y2="260" stroke="#007683" stroke-width="2" />
+<line x1="318.88" y1="252" x2="318.88" y2="260" stroke="#007683" stroke-width="2" />
+<circle cx="285.19" cy="256" r="5.5" fill="#007683" stroke="white" stroke-width="1.5"/>
+<text x="36" y="285" fill="#25384a" font-size="13" font-weight="400" font-family="Arial,sans-serif" text-anchor="middle">−6</text>
+<text x="104" y="285" fill="#25384a" font-size="13" font-weight="400" font-family="Arial,sans-serif" text-anchor="middle">−4</text>
+<text x="172" y="285" fill="#25384a" font-size="13" font-weight="400" font-family="Arial,sans-serif" text-anchor="middle">−2</text>
+<text x="240" y="285" fill="#25384a" font-size="13" font-weight="400" font-family="Arial,sans-serif" text-anchor="middle">0</text>
+<text x="308" y="285" fill="#25384a" font-size="13" font-weight="400" font-family="Arial,sans-serif" text-anchor="middle">+2</text>
+<text x="376" y="285" fill="#25384a" font-size="13" font-weight="400" font-family="Arial,sans-serif" text-anchor="middle">+4</text>
+<text x="444" y="285" fill="#25384a" font-size="13" font-weight="400" font-family="Arial,sans-serif" text-anchor="middle">+6</text>
+<text x="240" y="310" fill="#25384a" font-size="15" font-weight="700" font-family="Arial,sans-serif" text-anchor="middle">Cambio entre 2025 y 2026 (puntos porcentuales)</text>
+<text x="20" y="340" fill="#25384a" font-size="13" font-weight="400" font-family="Arial,sans-serif" text-anchor="start">Punto: estimación. Barra: intervalo de confianza aprox. del 95%.</text>
+<text x="20" y="361" fill="#516478" font-size="11" font-weight="400" font-family="Arial,sans-serif" text-anchor="start">Fuente: ENE, INE. Cálculos propios.</text>
+<text x="460" y="361" fill="#516478" font-size="11" font-weight="400" font-family="Arial,sans-serif" text-anchor="end">Cristian Candia, Ph.D.</text>
+</svg>
