@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-labelledby="title desc">
+<title id="title">Más jóvenes llevan meses buscando</title><desc id="desc">Entre quienes ya habían trabajado, el número estimado de desocupados de 15 a 34 años que llevaban al menos tres meses buscando subió de 169 mil en 2025 a 230 mil en 2026.</desc>
+<rect width="640" height="330" rx="14" fill="#f6f8fb"/>
+<g font-family="system-ui, sans-serif" fill="#1f364b">
+<text x="25" y="43" font-size="28" font-weight="700">Más jóvenes llevan meses buscando</text>
+<text x="25" y="75" font-size="18">Personas de 15 a 34 años que ya habían trabajado</text>
+<text x="25" y="98" font-size="18">y llevaban al menos tres meses buscando empleo</text>
+<text x="25" y="151" font-size="23" font-weight="650">2025</text>
+<rect x="106" y="125" width="309.7277342979586" height="33" rx="4" fill="#93aebb"/>
+<text x="427" y="151" font-size="23" font-weight="700">169 mil</text>
+<text x="25" y="207" font-size="23" font-weight="650">2026</text>
+<rect x="106" y="181" width="422" height="33" rx="4" fill="#29738b"/>
+<text x="540" y="207" font-size="23" font-weight="700">230 mil</text>
+<text x="25" y="265" font-size="24" font-weight="700">+61 mil en un año</text>
+<text x="25" y="299" font-size="15">Fuente: INE, ENE. Agosto a octubre de cada año.</text>
+<text x="615" y="316" font-size="14" font-weight="500" fill="#527084" text-anchor="end">Cristian Candia, Ph.D.</text>
+</g></svg>

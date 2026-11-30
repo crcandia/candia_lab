@@ -19,6 +19,8 @@ El alza del último año se entiende mejor si ampliamos la mirada hasta los 34 a
 
 La encuesta permite mirar más allá de cuántas personas estaban sin empleo. Entre los 15 y los 34 años que ya habían trabajado, unas **169 mil personas** llevaban al menos tres meses buscando en 2025. Un año después eran **230 mil**. Son unas **61 mil personas más** que, al momento de responder, seguían buscando después de varios meses.
 
+![Entre quienes ya habían trabajado, el número estimado de desocupados de 15 a 34 años que llevaban al menos tres meses buscando subió de 169 mil en 2025 a 230 mil en 2026.](busqueda-tres-meses.svg)
+
 Una política de primer empleo puede ayudar a quienes todavía no han trabajado. Pero deja fuera a buena parte de quienes explican el alza: personas con experiencia laboral que necesitan encontrar el siguiente puesto.
 
 ## Dónde se puede estar trabando la vuelta

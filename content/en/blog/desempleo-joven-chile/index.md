@@ -19,6 +19,8 @@ Looking at people up to age 34 helps explain who accounted for the rise over the
 
 The survey tells us more than how many people were out of work. Among 15- to 34-year-olds who had worked before, about **169,000** had been looking for at least three months in 2025. A year later, it was **230,000**. That is about **61,000 more people** who were still looking after several months when the survey reached them.
 
+![Among previously employed people aged 15 to 34, the estimated number still looking after at least three months rose from 169,000 in 2025 to 230,000 in 2026.](busqueda-tres-meses.svg)
+
 First-job programs can help people who have never worked. But they leave out much of the group behind this year’s increase: people with work experience who need to find their next job.
 
 ## Where the return to work may be slowing
