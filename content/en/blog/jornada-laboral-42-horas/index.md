@@ -1,24 +1,24 @@
 ---
-title: "For whom did the 42-hour workweek become common in Chile?"
+title: "42 hours is now the most common workweek. For whom?"
 date: "2026-11-30"
 authors:
   - admin
-summary: "In Chile’s private sector, 51% of formal employees reported usually working exactly 42 hours a week, compared with 16% of informal employees."
+summary: "The 42-hour week overtook the 44-hour week among private-sector employees, with a sharper shift among formal workers."
 tags:
   - Labor Markets
 translationKey: "jornada-laboral-42-horas"
 ---
 
-In August–October 2026, **50.7% of formal private-sector employees in Chile reported usually working exactly 42 hours a week**. Among informal private-sector employees, the figure was 16.4%. A year earlier, those shares were 9.6% and 2.5%, respectively.
+In 2025, the most common answer when private-sector employees were asked how many hours they usually worked in a week was 44. A year later, only 5.4% reported that schedule. The 42-hour week had taken its place, reaching 45.1%.
 
-![Share reporting exactly 42 usual weekly hours in 2025 and 2026, by employment formality.](grafico.svg)
+![The share of private-sector employees reporting exactly 42, 44 or 45 usual weekly hours, 2023 to 2026.](trayectoria-jornada.svg)
 
-The shift is visible in the full distribution. The most common usual workweek among private-sector employees was 45 hours in 2023, 44 in 2024 and 2025, and 42 in 2026. In April 2026, Chile lowered its standard weekly cap from 44 to 42 hours [for workers covered by the reduction](https://www.dt.gob.cl/portal/1626/w3-article-129225.html).
+The distribution had shifted before, from 45 hours in 2023 to 44 in 2024. In April 2026, [the standard weekly cap fell to 42 hours](https://www.dt.gob.cl/portal/1626/w3-article-129225.html) for workers covered by the reduction. But the new schedule did not become equally common for everyone. **In 2026, 50.7% of formal private-sector employees reported usually working exactly 42 hours, compared with 16.4% of informal employees.**
 
-### Usual hours and hours actually worked
+![Private-sector employees reporting exactly 42 usual weekly hours by employment formality.](grafico.svg)
 
-Average usual weekly hours fell by about **79 minutes** from 2025 to 2026. Hours actually worked in the survey reference week fell by about **31 minutes** on average, including valid records of zero hours. The first measure describes a usual week; the second records what happened in a specific week. Their difference does not measure overtime or noncompliance.
+How much did working time change? The usual workweek fell by **79 minutes** on average. When the survey asks how many hours respondents actually worked in a particular week, the average fell by **31 minutes**. That second measure includes valid records of zero hours. The gap between the two declines does not measure overtime or noncompliance.
 
-The most common workweek changed, and the shift to exactly 42 hours was much larger among formal workers. These survey snapshots cannot show how much any one worker’s hours changed or how much of the shift was caused by the law.
+The survey shows 42 hours overtaking 44 as the most common workweek, and the shift was far more marked in formal employment. These are two survey snapshots, not a record of the same workers over time or an estimate of the law’s effect.
 
 **Source and method.** [ENE microdata](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion) for August–October of each year, using quarterly population weights for private-sector employees with valid hours. The [INE presentation](https://www.ine.gob.cl/docs/default-source/prensa-y-comunicacion/presentacion-empleo-aso-26_v1.pdf#page=26) shows the distribution among formal private-sector employees. This analysis adds the comparison with informal employees.

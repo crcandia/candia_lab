@@ -1,22 +1,24 @@
 ---
-title: "Who accounts for the rise in unemployment in Chile?"
+title: "Which age groups accounted for the rise in unemployment in Chile?"
 date: "2026-11-30"
 authors:
   - admin
-summary: "People aged 15 to 34 accounted for 61% of the net increase in unemployment."
+summary: "Unemployment rates rose fastest among people aged 15 to 24, but ages 25 to 34 added more to the total."
 tags:
   - Labor Markets
 translationKey: "desempleo-joven-chile"
 ---
 
-Chile’s unemployment rate rose from 8.4% to 10.0% in one year. The national average does not show who accounted for that increase. A breakdown of Chile’s National Employment Survey (ENE) shows that **people aged 15 to 34 accounted for 61% of the net increase in unemployment**.
+Look only at the rates and Chile’s unemployment story seems to begin and end with people under 25. In August–October 2026, one in four people aged 15 to 24 who were in the labor force were unemployed. A year earlier, it was one in five. No other age group we compared saw a rise that large.
 
-From August–October 2025 to the same quarter in 2026, the estimated number of unemployed people rose by about 170,000. Around 103,000 of that increase came from people under 35: 41,000 aged 15 to 24 and 62,000 aged 25 to 34. The unemployment rate rose more in the younger group, but the 25–34 group added more people to the national total.
+![Unemployment by age. The rate for ages 15 to 24 rose from 20.4% to 25.4% between 2025 and 2026.](grafico.svg)
 
-![Unemployment rates by age in 2025 and 2026. The two groups under 35 saw the largest increases.](grafico.svg)
+Now count people. The number of unemployed 15- to 24-year-olds rose by about 41,000. The number aged 25 to 34 rose by about 62,000, even though their rate went up less. Their labor force was more than three times as large. A smaller change in the rate could still add more people to the total.
 
-Among 15- to 24-year-olds, unemployment rose from 20.4% to 25.4%. That is roughly one in four **young people in the labor force**, not one in four young people in Chile. Among 25- to 34-year-olds, the rate rose from 9.7% to 12.3%.
+![Net increase in unemployment by age: 41,000 aged 15 to 24, 62,000 aged 25 to 34, 55,000 aged 35 to 54 and 11,000 aged 55 or older.](saldo-por-edad.svg)
 
-The 61% figure answers a different question from the unemployment rate: how much of the overall increase came from each age group? These are two survey snapshots, not a record of the same people over time. They do not tell us who lost a job or why unemployment rose.
+Together, people under 35 accounted for **103,000 of the estimated net increase of 170,000 unemployed people, or 61%**. That is what the national rate, which rose from 8.4% to 10.0%, cannot tell you on its own. The youngest group had the highest rate. The next age group accounted for the largest rise in the number of people unemployed.
+
+The survey compares two snapshots. It does not track who lost a job, who found one in the meantime, or why unemployment rose.
 
 **Source and method.** Calculations use [ENE microdata](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion) and the survey’s quarterly population weights. See [INE bulletin 337](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-337.pdf) for the rounded national rates.
