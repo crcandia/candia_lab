@@ -1,9 +1,10 @@
 ---
-title: "El desempleo juvenil volvió al nivel de la pandemia en Chile"
+title: "103 mil jóvenes más en desempleo en Chile. ¿Dónde se acumuló el alza?"
+subtitle: "Entre los jóvenes que estaban fuera de la fuerza laboral por estudios, casi la misma proporción pasó a trabajar o a buscar empleo. Lo que cambió fue el resultado: de cada 100 que dieron ese paso, 60 tenían trabajo tres meses después, frente a 65 el año anterior."
 date: "2026-11-30"
 authors:
   - admin
-summary: "La tasa entre los 15 y 24 años llegó al 25,4%. El alza del último año entre los menores de 35 se concentró en quienes ya habían trabajado."
+summary: "Entre los jóvenes que se incorporaron a la fuerza laboral desde fuera por estudios, 60 de cada 100 tenían trabajo tres meses después, frente a 65 el año anterior."
 tags:
   - Mercado Laboral
 translationKey: "desempleo-joven-chile"

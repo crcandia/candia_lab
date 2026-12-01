@@ -1,9 +1,10 @@
 ---
-title: "Youth unemployment in Chile is back at its pandemic level"
+title: "103,000 more young people unemployed in Chile. Where did the increase come from?"
+subtitle: "Among young people initially outside the labor force for study, roughly the same share went into work or started looking for a job. What changed was the outcome: of every 100 who made that move, 60 had a job three months later, down from 65 a year earlier."
 date: "2026-11-30"
 authors:
   - admin
-summary: "Unemployment reached 25.4% among 15- to 24-year-olds. The past year’s rise among under-35s was concentrated among people who had worked before."
+summary: "Among young people who joined the labor force after being outside it for study, 60 in 100 had a job three months later, down from 65 a year earlier."
 tags:
   - Labor Markets
 translationKey: "desempleo-joven-chile"
