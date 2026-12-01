@@ -7,13 +7,13 @@ authors:
 - pulgar
 - diego
 - admin
-date: '2026-10-19T00:00:00Z'
+date: '2026-12-01T00:00:00Z'
 doi: 10.1103/j34h-jppd
-publication: '*Physical Review Physics Education Research* (aceptado)'
+publication: '*Physical Review Physics Education Research*, 22(2), 020164'
 publication_short: Physical Review Physics Education Research
-subtitle: Aceptado el 19 de octubre de 2026
-url_source: https://journals.aps.org/prper/accepted/10.1103/j34h-jppd
-publishDate: '2026-10-19T00:00:00Z'
+subtitle: Publicado el 1 de diciembre de 2026 · Selección editorial
+url_source: https://journals.aps.org/prper/abstract/10.1103/j34h-jppd
+publishDate: '2026-12-01T00:00:00Z'
 publication_types:
 - '2'
 abstract: Un estudio longitudinal de 98 estudiantes de ingeniería examina las relaciones de consulta a docentes,
@@ -34,5 +34,8 @@ image:
 
 ---
 
-*Figura: Redes de búsqueda de consejo antes y después del semestre en cuatro sesiones de laboratorio. De Ruyt, Stari, Pulgar, Ramirez and Candia, accepted manuscript (2026), Figure 1.*
+*Figura 1. Redes de consulta al inicio y al final del semestre en cuatro secciones de laboratorio. De Ruyt et al. (2026). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
+## El estudio en video
+
+{{< publication-video src="media/publications/layered-advice-seeking-2026.mp4" lang="es" label="Video sobre cómo buscan ayuda los estudiantes en los laboratorios de física" fallback="Abrir el video" >}}

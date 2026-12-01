@@ -1,0 +1,5 @@
+{{- $src := .Get "src" | relURL -}}
+<video controls playsinline preload="metadata" lang="{{ .Get "lang" }}" aria-label="{{ .Get "label" }}" style="display:block;width:100%;max-width:22rem;height:auto;margin:1rem auto;">
+  <source src="{{ $src }}" type="video/mp4">
+  <a href="{{ $src }}">{{ .Get "fallback" }}</a>
+</video>

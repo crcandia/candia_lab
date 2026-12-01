@@ -7,13 +7,13 @@ authors:
 - pulgar
 - diego
 - admin
-date: '2026-10-19T00:00:00Z'
+date: '2026-12-01T00:00:00Z'
 doi: 10.1103/j34h-jppd
-publication: '*Physical Review Physics Education Research* (accepted)'
+publication: '*Physical Review Physics Education Research*, 22(2), 020164'
 publication_short: Physical Review Physics Education Research
-subtitle: Accepted 19 October 2026
-url_source: https://journals.aps.org/prper/accepted/10.1103/j34h-jppd
-publishDate: '2026-10-19T00:00:00Z'
+subtitle: Published 1 December 2026 · Editors’ Suggestion
+url_source: https://journals.aps.org/prper/abstract/10.1103/j34h-jppd
+publishDate: '2026-12-01T00:00:00Z'
 publication_types:
 - '2'
 abstract: A longitudinal study of 98 engineering students examines advice-seeking ties to instructors, within laboratory
@@ -33,5 +33,8 @@ image:
 
 ---
 
-*Figure: Advice-seeking networks before and after the semester for four laboratory sessions. De Ruyt, Stari, Pulgar, Ramirez and Candia, accepted manuscript (2026), Figure 1.*
+*Figure 1. Advice-seeking networks at the beginning and end of the semester in four laboratory sections. De Ruyt et al. (2026). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
+## Video summary (in Spanish)
+
+{{< publication-video src="media/publications/layered-advice-seeking-2026.mp4" lang="es" label="Spanish-language video explaining how students seek advice in physics labs" fallback="Open the video" >}}
