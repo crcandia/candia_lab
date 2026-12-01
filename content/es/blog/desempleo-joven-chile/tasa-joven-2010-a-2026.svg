@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 394" role="img" aria-labelledby="t d"><title id="t">Desempleo juvenil en Chile, 2010–2026</title><desc id="d">Tasa de desempleo de 15 a 24 años en agosto–octubre de cada año. La tasa llegó a 25,4% en 2020 y en 2026.</desc><rect width="700" height="394" rx="12" fill="#fff"/>
+<text x="23.00" y="40.00" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#183348" text-anchor="start">Desempleo juvenil en Chile</text>
+<text x="23.00" y="69.00" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#496177" text-anchor="start">15 a 24 años · Agosto–octubre de cada año</text>
+<rect x="65.00" y="98" width="135.31" height="206" fill="#f4f7f9"/>
+<rect x="200.31" y="98" width="146.87" height="206" fill="#e9eff3"/>
+<rect x="347.18" y="98" width="146.87" height="206" fill="#f4f7f9"/>
+<rect x="494.05" y="98" width="146.87" height="206" fill="#e9eff3"/>
+<rect x="640.92" y="98" width="28.08" height="206" fill="#f4f7f9"/>
+<line x1="65.00" y1="304.00" x2="669.00" y2="304.00" stroke="#d3dce5" stroke-width="1"/>
+<text x="55.00" y="310.00" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#496177" text-anchor="end">10%</text>
+<line x1="65.00" y1="252.50" x2="669.00" y2="252.50" stroke="#d3dce5" stroke-width="1"/>
+<text x="55.00" y="258.50" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#496177" text-anchor="end">15%</text>
+<line x1="65.00" y1="201.00" x2="669.00" y2="201.00" stroke="#d3dce5" stroke-width="1"/>
+<text x="55.00" y="207.00" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#496177" text-anchor="end">20%</text>
+<line x1="65.00" y1="149.50" x2="669.00" y2="149.50" stroke="#d3dce5" stroke-width="1"/>
+<text x="55.00" y="155.50" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#496177" text-anchor="end">25%</text>
+<line x1="65.00" y1="98.00" x2="669.00" y2="98.00" stroke="#d3dce5" stroke-width="1"/>
+<text x="55.00" y="104.00" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#496177" text-anchor="end">30%</text>
+<text x="72.34" y="331.00" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#183348" text-anchor="middle">2010</text>
+<text x="219.21" y="331.00" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#183348" text-anchor="middle">2014</text>
+<text x="366.08" y="331.00" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#183348" text-anchor="middle">2018</text>
+<text x="512.95" y="331.00" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#183348" text-anchor="middle">2022</text>
+<text x="659.82" y="331.00" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#183348" text-anchor="middle">2026</text>
+<polyline points="72.34,215.96 109.06,224.07 145.78,241.89 182.50,251.18 219.21,245.83 255.93,252.48 292.65,262.40 329.36,234.29 366.08,223.79 402.80,217.50 439.52,144.95 476.23,228.55 512.95,209.90 549.67,186.41 586.39,188.50 623.10,196.74 659.82,145.54" fill="none" stroke="#2a7388" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="72.34" cy="215.96" r="3" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<circle cx="109.06" cy="224.07" r="3" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<circle cx="145.78" cy="241.89" r="3" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<circle cx="182.50" cy="251.18" r="3" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<circle cx="219.21" cy="245.83" r="3" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<circle cx="255.93" cy="252.48" r="3" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<circle cx="292.65" cy="262.40" r="3" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<circle cx="329.36" cy="234.29" r="3" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<circle cx="366.08" cy="223.79" r="3" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<circle cx="402.80" cy="217.50" r="3" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<circle cx="439.52" cy="144.95" r="5" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<text x="439.52" y="131.95" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#183348" text-anchor="middle">25,4%</text>
+<circle cx="476.23" cy="228.55" r="3" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<circle cx="512.95" cy="209.90" r="3" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<circle cx="549.67" cy="186.41" r="3" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<circle cx="586.39" cy="188.50" r="3" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<circle cx="623.10" cy="196.74" r="3" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<circle cx="659.82" cy="145.54" r="5" fill="#2a7388" stroke="#fff" stroke-width="1.1"/>
+<text x="656.82" y="132.54" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#183348" text-anchor="end">25,4%</text>
+<text x="23.00" y="372.00" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#496177" text-anchor="start">Fuente: Encuesta Nacional de Empleo (ENE), INE.</text>
+<text x="676.00" y="372.00" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#496177" text-anchor="end">Cristian Candia, Ph.D.</text>
+</svg>

@@ -23,7 +23,7 @@ I followed the same people in [Chile’s National Employment Survey (ENE)](https
 
 National unemployment reached **10.0%**, or about 1.04 million people. Among 15- to 24-year-olds, **186,000 were unemployed: 25.4%** of the age group’s labor force, two and a half times the national rate and back at its level in the same months of 2020. A year earlier, those rates were 8.4% and 20.4%. The [National Employment Survey (ENE) from Chile’s statistics agency, INE](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion) shows how the youth rate has changed over time (**figure 1**) and lets us track what happened to people looking for work.
 
-{{< figure src="tasa-joven-historica.svg" alt="Unemployment rate ages 15 to 24, August to October. It rose from 18.4% in 2019 to 25.4% in 2020, fell to 17.3% in 2021, and returned to 25.4% in 2026, up from 20.4% in 2025." caption="**Figure 1.** Unemployment rate for ages 15–24. August–October of each year, 2019–2026. Source: ENE, INE." >}}
+{{< figure src="tasa-joven-2010-a-2026.svg" alt="Unemployment at ages 15–24 in August–October each year from 2010 to 2026. The rate reached 25.4% in both 2020 and 2026." caption="**Figure 1.** Unemployment rate for ages 15–24. August–October of each year, 2010–2026. Source: ENE, INE." >}}
 
 The unemployment rate measures the share of the **labor force** that is unemployed. The labor force includes people **with a job**, including those temporarily absent from one, and people who are **unemployed**: without work, looking for a job in the previous four weeks and available to start in the following two. People without a job who fall outside that definition, such as a student who is not looking for work, are **outside the labor force**.
 
@@ -93,6 +93,7 @@ Digital postings rose 1.0%, and mentions of large language models went from 1.9 
 
 - [INE · National Employment Survey: microdata and results](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion)
 - [INE · National Bulletin 337: August–October 2026](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-337.pdf)
+- [INE · Quarterly employment indicators by age group, from 2010](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_edad.xlsx?sfvrsn=3fc0d55f_38)
 - [INE · National Employment Survey methodology](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/metodologia/espanol/metodolog%C3%ADa-encuesta-nacional-de-empleo-ene-2020.pdf#page=10)
 - [INE · ENE codebook: labor market status](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/bbdd/libro-de-codigos/codigos-ene-2020.pdf#page=69)
 - [SENCE · SABE report for the third quarter of 2026](https://sence.gob.cl/sites/default/files/sabe_informe_2026_tercer_trimestre.pdf)

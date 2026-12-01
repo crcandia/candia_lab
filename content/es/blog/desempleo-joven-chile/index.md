@@ -23,7 +23,7 @@ Seguí a las mismas personas en la [Encuesta Nacional de Empleo (ENE) del INE](h
 
 En el país, el desempleo llegó al **10,0%**: 1,04 millones de personas. Entre los jóvenes de 15 a 24 años, **186 mil estaban en desempleo: un 25,4%** de quienes trabajaban o buscaban trabajo, dos veces y media la tasa nacional y el mismo nivel que en esos meses de 2020. Un año antes, las tasas eran 8,4% y 20,4%, respectivamente. La **figura 1** muestra el salto de la tasa juvenil en el último año.
 
-{{< figure src="tasa-joven-historica.svg" alt="Tasa de desempleo de 15 a 24 años, agosto a octubre. En 2019 era 18,4%, subió a 25,4% en 2020, bajó a 17,3% en 2021 y volvió a 25,4% en 2026, desde 20,4% en 2025." caption="**Figura 1.** Tasa de desempleo de 15 a 24 años. Agosto–octubre de cada año, 2019–2026. Fuente: ENE, INE." >}}
+{{< figure src="tasa-joven-2010-a-2026.svg" alt="Desempleo de 15 a 24 años en agosto–octubre de cada año, de 2010 a 2026. Llegó a 25,4% en 2020 y en 2026." caption="**Figura 1.** Tasa de desempleo de 15 a 24 años. Agosto–octubre de cada año, 2010–2026. Fuente: ENE, INE." >}}
 
 La tasa se calcula sobre la **fuerza laboral**: las personas **con empleo** y las personas **en desempleo**. El primer grupo incluye a quienes trabajaron en la semana de referencia o conservaban un empleo durante una ausencia temporal. Quienes estaban en desempleo estaban sin trabajo, habían buscado en las cuatro semanas anteriores y estaban disponibles para empezar en las dos siguientes. Quien está sin trabajo y queda fuera de esa definición, como un estudiante que no busca empleo, está **fuera de la fuerza laboral**.
 
@@ -93,6 +93,7 @@ Los avisos para perfiles digitales subieron 1,0% y las menciones a modelos de le
 
 - [INE · Encuesta Nacional de Empleo: microdatos y resultados](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion)
 - [INE · Boletín nacional 337: agosto–octubre de 2026](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-337.pdf)
+- [INE · Serie trimestral por tramo etario, desde 2010](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales_edad.xlsx?sfvrsn=3fc0d55f_38)
 - [INE · Manual conceptual y metodológico de la ENE](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/metodologia/espanol/metodolog%C3%ADa-encuesta-nacional-de-empleo-ene-2020.pdf#page=10)
 - [INE · Libro de códigos: clasificación por situación laboral](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/bbdd/libro-de-codigos/codigos-ene-2020.pdf#page=69)
 - [SENCE · SABE: informe del tercer trimestre de 2026](https://sence.gob.cl/sites/default/files/sabe_informe_2026_tercer_trimestre.pdf)
