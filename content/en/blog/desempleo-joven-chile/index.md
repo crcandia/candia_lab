@@ -16,9 +16,9 @@ share: false
 
 {{< article-share >}}
 
-**Chile had 103,000 more unemployed young people than a year earlier.** Between August and October 2026, about 498,000 people aged 15 to 34 were out of work and looking for a job, up from 395,000 in the same months of 2025. What changed for people trying to find work?
+**Chile had 103,000 more unemployed young people than a year earlier.** Between August and October 2026, about 498,000 people aged 15 to 34 were out of work and looking for a job, up from 395,000 in the same months of 2025. Did more people lose jobs, or did the search for work change?
 
-Following the same people in Chile’s National Employment Survey (ENE) helps pinpoint where part of the increase accumulated. Among young people initially outside the labor force for study, roughly the same share moved into work or began looking and was available. But **of every 100 who made that move, 60 had a job at the next interview, down from 65 a year earlier.** In the accounting, that decline explains about **36,000 of the 47,000 additional moves into unemployment from this group**.
+I followed the same people in [Chile’s National Employment Survey (ENE)](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion). Part of the rise came among young people who had been outside the labor force for study: **the share moving into work or active job search stayed close to 10%, but fewer of those who made that move had a job three months later.** To see how much that mattered, start with who was out of work and how they got there.
 
 National unemployment reached **10.0%**, or about 1.04 million people. Among 15- to 24-year-olds, **186,000 were unemployed: 25.4%** of the age group’s labor force, two and a half times the national rate and back at its level in the same months of 2020. A year earlier, those rates were 8.4% and 20.4%. The [National Employment Survey (ENE) from Chile’s statistics agency, INE](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion) shows how the youth rate has changed over time (**figure 1**) and lets us track what happened to people looking for work.
 
@@ -32,7 +32,7 @@ Of the additional 103,000 young people who were unemployed, **about 94,500 had w
 
 {{< figure src="saldo-por-edad.svg" alt="Net increase in unemployment by age between 2025 and 2026: 41,000 aged 15 to 24, 62,000 aged 25 to 34, 55,000 aged 35 to 54 and 11,000 aged 55 or older." caption="**Figure 2.** Change in the number of unemployed people by age. August–October 2026 versus the same quarter in 2025. Source: ENE, INE." >}}
 
-Finding the next job was part of the problem. Among people aged 15 to 34 with previous work experience, **230,000 had been looking for work for at least three months** when interviewed, up from 169,000 in 2025 (**figure 3**).
+Among people aged 15 to 34 with previous work experience, **230,000 had been looking for work for at least three months** when interviewed, up from 169,000 in 2025 (**figure 3**). More people were facing long searches. To understand the rise, we need to look at what they were doing before they showed up as unemployed.
 
 {{< figure src="busqueda-tres-meses.svg" alt="Among previously employed people aged 15 to 34, the estimated number still looking after at least three months rose from 169,000 in 2025 to 230,000 in 2026." caption="**Figure 3.** Previously employed people aged 15–34 who had been looking for work for at least three months at their interview. August–October 2025 and 2026. Source: ENE, INE." >}}
 
@@ -42,13 +42,13 @@ I followed people across interviews three months apart. Across the four intervie
 
 {{< figure src="sankey-flujos.svg" alt="Employment to unemployment: 612.3k; unemployment to employment: 612.0k; outside the labor force to unemployment: 590.1k; unemployment to outside the labor force: 480.2k." caption="**Figure 4.** Moves into and out of unemployment at ages 15–34, in thousands. Sum across four interview pairs between August–October 2025 and August–October 2026. Band width represents the estimated number of moves. One person can appear in more than one pair. Source: ENE, INE." >}}
 
-That second exchange produced **110,000 net moves into unemployment** (approximate interval: 76,000 to 146,000). The net flow with employment was close to zero. After allowing for the change in population size, the balance matches the observed increase of 103,000 unemployed people (**figure 5**).
+That second exchange produced **110,000 net moves into unemployment** (approximate interval: 76,000 to 146,000). Meanwhile, moves from work into unemployment were nearly offset by returns to work. After allowing for the change in population size, the balance matches the increase of 103,000 unemployed people (**figure 5**). The biggest clue lies with people who had been outside the labor force.
 
 {{< figure src="balance-anual.svg" alt="From August–October 2025 to August–October 2026, the net flow between being outside the labor force and unemployment added 109.9 thousand. The net flow between employment and unemployment added 0.3 thousand. The population-size adjustment subtracted 6.8 thousand. The total observed increase was 103.5 thousand." caption="**Figure 5.** Accounting for the increase in unemployment at ages 15–34. Each net flow subtracts moves in the opposite direction. Lines show approximate 95% uncertainty intervals. Source: ENE, INE." >}}
 
 ## Moving from study into work
 
-About **74,000 of those 110,000 net moves** involved people who reported study-related reasons at the interview when they were outside the labor force. This group had accounted for about 37,000 net moves in the previous period. What changed?
+About **74,000 of those 110,000 net moves** involved people who reported study-related reasons at the interview when they were outside the labor force. This group had accounted for about 37,000 net moves in the previous period. Did more young people start looking, or did fewer of those who entered have a job?
 
 Start with **1,000 young people outside the labor force for study-related reasons**. In 2024–2025, three months later about **63 had a job**, **34 were unemployed** and 903 were still outside the labor force. In 2025–2026, **60 had a job**, **41 were unemployed** and 899 were still outside (**figure 6A**). Moves into unemployment rose from **34 to 41 per 1,000**: an increase of about **0.7 percentage points** in the starting group.
 
@@ -56,13 +56,13 @@ Start with **1,000 young people outside the labor force for study-related reason
 
 To see why, focus on the **one in ten who moved into work or were looking and available**. Within that smaller group, **of every 100 who moved into work or a job search, 65 had a job in the earlier period, compared with 60 in the later one**. The estimated fall was 5.2 percentage points (approximate interval: −9.1 to −1.2). The estimated number of moves from being outside the labor force for study into unemployment rose by about **47,000**, to roughly 282,000.
 
-The change accounts for about **36,000 of the 47,000 additional moves into unemployment** from this group, before subtracting moves in the opposite direction (**figure 6B**). The 36,000 are part of the change in that flow, not a direct share of the 103,000 additional unemployed people aged 15 to 34 nationwide. The survey shows where unemployment accumulated. Explaining whether opportunities narrowed or the mix of entrants changed takes data on which jobs opened and who could apply.
+The change accounts for about **36,000 of the 47,000 additional moves into unemployment** from this group, before subtracting moves in the opposite direction (**figure 6B**). These are moves between interviews. The 103,000 in the opening compares the number of unemployed people at two points in time. Part of the increase accumulated as young people moved from study into the labor force. The next question is whether the outcome also worsened for those who were already looking for work.
 
 ## What happened to people who were already looking?
 
 Among people who were already unemployed, the share with a job three months later went from **37.0% to 34.9%**. Among those with a job, the share that moved into unemployment rose from **4.8% to 5.4%**. Both comparisons are more uncertain than the result for people moving from study into the labor force.
 
-Finding a job is one step. Finding a stable one is another. **Some 42.1% of people moving from unemployment into work took informal jobs**, compared with 45.0% in the previous period. Around **77%** of written contracts were fixed-term in both periods. Informal and fixed-term work were common. Pay and how long these jobs lasted would tell us more about changes in job quality.
+For those who returned to work, the kind of job matters, too. **Some 42.1% of people moving from unemployment into work took informal jobs**, compared with 45.0% in the previous period. Around **77%** of written contracts were fixed-term in both periods. Informal and fixed-term work were common. Pay and how long the jobs lasted would tell us more about job quality. To see what options people faced before landing a job, we can look at postings.
 
 ## What jobs were opening up?
 
@@ -72,9 +72,7 @@ From July to September 2026, [SENCE’s online job-posting monitor, SABE](https:
 
 Digital postings rose 1.0%, and mentions of large language models went from 1.9 to 5.2 per thousand postings. These are two different signals: one about the jobs advertised, the other about what employers ask for. In [Where Will Tomorrow’s Experts Come From If We Stop Hiring Juniors?](/blog/de-donde-saldran-los-expertos/) I discussed how the same job can keep appearing in postings while the experience bar rises.
 
-The question for Chile is specific: **within the same occupation, are there fewer openings for people with little experience?** Answering it requires comparing experience requirements by occupation across the same job boards and periods. That would take us from seeing where the transition to employment breaks down to understanding what gets in its way.
-
-**Of the 47,000 additional moves into unemployment among young people initially outside the labor force for study, about 36,000 are accounted for by the fall in the share who had a job when they joined the labor force.**
+**About 36,000 of the 47,000 additional moves into unemployment from the study group reflect a smaller share of entrants having a job.** What options did young people face when they made that move? If fewer openings within the same occupation accept candidates with little experience, that would give us a place to look. Testing it means comparing requirements for the same kinds of jobs on the same job boards across both years.
 
 {{< article-details label="Show data and methods" >}}
 
