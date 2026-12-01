@@ -1,37 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc"><title id="title">El desempleo en Chile</title><desc id="desc">Tasas nacional y juvenil y cambio en el empleo entre jóvenes que pasaron desde los estudios al mercado laboral.</desc><rect width="1080" height="1350" fill="#f7f5ef"/>
 <rect x="54" y="57" width="75" height="7" rx="3" fill="#a15235"/>
 <text x="54" y="108" text-anchor="start" fill="#496177" font-size="23" font-weight="700" font-family="Arial, sans-serif">CHILE  /  MERCADO LABORAL</text>
-<text x="54" y="182" text-anchor="start" fill="#13293b" font-size="68" font-weight="700" font-family="Arial, sans-serif">El desempleo subió</text>
-<text x="54" y="256" text-anchor="start" fill="#13293b" font-size="68" font-weight="700" font-family="Arial, sans-serif">más entre los jóvenes</text>
-<text x="56" y="307" text-anchor="start" fill="#496177" font-size="29" font-weight="400" font-family="Arial, sans-serif">Agosto–octubre de cada año · % de la fuerza laboral</text>
+<text x="54" y="183" text-anchor="start" fill="#13293b" font-size="68" font-weight="700" font-family="Arial, sans-serif">103 mil jóvenes más</text>
+<text x="54" y="255" text-anchor="start" fill="#13293b" font-size="65" font-weight="700" font-family="Arial, sans-serif">en desempleo en Chile</text>
+<text x="56" y="303" text-anchor="start" fill="#496177" font-size="25" font-weight="400" font-family="Arial, sans-serif">15 a 34 años · agosto–octubre de 2026 frente al mismo trimestre de 2025</text>
 <rect x="56" y="347" width="968" height="336" rx="20" fill="#ffffff"/>
-<text x="88" y="407" text-anchor="start" fill="#13293b" font-size="33" font-weight="700" font-family="Arial, sans-serif">Nacional</text>
+<text x="990" y="375" text-anchor="end" fill="#496177" font-size="19" font-weight="400" font-family="Arial, sans-serif">Tasas de agosto–octubre · % de la fuerza laboral</text>
+<text x="88" y="407" text-anchor="start" fill="#13293b" font-size="32" font-weight="700" font-family="Arial, sans-serif">Nacional</text>
+<text x="990" y="407" text-anchor="end" fill="#496177" font-size="26" font-weight="400" font-family="Arial, sans-serif">1,04 millones en desempleo en 2026</text>
 <text x="88" y="449" text-anchor="start" fill="#496177" font-size="25" font-weight="400" font-family="Arial, sans-serif">2025</text>
-<rect x="176" y="423" width="210.0" height="34" rx="5" fill="#d4dfe7"/>
-<text x="401.0" y="449" text-anchor="start" fill="#13293b" font-size="29" font-weight="700" font-family="Arial, sans-serif">8,4%</text>
+<rect x="176" y="423" width="211.19154857218115" height="34" rx="5" fill="#d4dfe7"/>
+<text x="402.19154857218115" y="449" text-anchor="start" fill="#13293b" font-size="29" font-weight="700" font-family="Arial, sans-serif">8,4%</text>
 <text x="88" y="493" text-anchor="start" fill="#496177" font-size="25" font-weight="400" font-family="Arial, sans-serif">2026</text>
-<rect x="176" y="467" width="250.0" height="34" rx="5" fill="#496177"/>
-<text x="441.0" y="493" text-anchor="start" fill="#13293b" font-size="29" font-weight="700" font-family="Arial, sans-serif">10,0%</text>
-<text x="88" y="558" text-anchor="start" fill="#13293b" font-size="33" font-weight="700" font-family="Arial, sans-serif">15 a 24 años</text>
+<rect x="176" y="467" width="249.41331938033292" height="34" rx="5" fill="#496177"/>
+<text x="440.41331938033295" y="493" text-anchor="start" fill="#13293b" font-size="29" font-weight="700" font-family="Arial, sans-serif">10,0%</text>
+<text x="88" y="558" text-anchor="start" fill="#13293b" font-size="32" font-weight="700" font-family="Arial, sans-serif">15 a 24 años</text>
+<text x="990" y="558" text-anchor="end" fill="#496177" font-size="26" font-weight="400" font-family="Arial, sans-serif">186 mil en desempleo en 2026</text>
 <text x="88" y="600" text-anchor="start" fill="#496177" font-size="25" font-weight="400" font-family="Arial, sans-serif">2025</text>
-<rect x="176" y="574" width="509.99999999999994" height="34" rx="5" fill="#d4dfe7"/>
-<text x="701.0" y="600" text-anchor="start" fill="#13293b" font-size="29" font-weight="700" font-family="Arial, sans-serif">20,4%</text>
+<rect x="176" y="574" width="510.33140050746476" height="34" rx="5" fill="#d4dfe7"/>
+<text x="701.3314005074648" y="600" text-anchor="start" fill="#13293b" font-size="29" font-weight="700" font-family="Arial, sans-serif">20,4%</text>
 <text x="88" y="644" text-anchor="start" fill="#496177" font-size="25" font-weight="400" font-family="Arial, sans-serif">2026</text>
-<rect x="176" y="618" width="635.0" height="34" rx="5" fill="#327b8a"/>
-<text x="826.0" y="644" text-anchor="start" fill="#13293b" font-size="29" font-weight="700" font-family="Arial, sans-serif">25,4%</text>
+<rect x="176" y="618" width="634.6044801448104" height="34" rx="5" fill="#327b8a"/>
+<text x="825.6044801448104" y="644" text-anchor="start" fill="#13293b" font-size="29" font-weight="700" font-family="Arial, sans-serif">25,4%</text>
 <text x="56" y="732" text-anchor="start" fill="#13293b" font-size="32" font-weight="700" font-family="Arial, sans-serif">Parte del alza se acumuló en el paso de estudiar a trabajar</text>
 <text x="56" y="774" text-anchor="start" fill="#496177" font-size="24" font-weight="400" font-family="Arial, sans-serif">Jóvenes de 15 a 34 años, inicialmente fuera de la fuerza laboral por estudios.</text>
 <text x="56" y="805" text-anchor="start" fill="#496177" font-size="24" font-weight="400" font-family="Arial, sans-serif">Tres meses después: quienes tenían trabajo o buscaban y podían empezar.</text>
-<text x="58" y="878" text-anchor="start" fill="#13293b" font-size="30" font-weight="700" font-family="Arial, sans-serif">2024–2025</text>
-<rect x="293" y="839" width="720" height="59" rx="6" fill="#a15235"/>
-<rect x="293" y="839" width="467.37930151954095" height="59" rx="6" fill="#327b8a"/>
-<text x="313" y="878" text-anchor="start" fill="#fff" font-size="27" font-weight="700" font-family="Arial, sans-serif">64,9% con trabajo</text>
-<text x="774.379301519541" y="878" text-anchor="start" fill="#fff" font-size="23" font-weight="700" font-family="Arial, sans-serif">35,1% en desempleo</text>
+<text x="58" y="873" text-anchor="start" fill="#13293b" font-size="30" font-weight="700" font-family="Arial, sans-serif">2024–2025</text>
+<rect x="293" y="834" width="720" height="59" rx="6" fill="#a15235"/>
+<rect x="293" y="834" width="467.37930151954095" height="59" rx="6" fill="#327b8a"/>
+<text x="313" y="873" text-anchor="start" fill="#fff" font-size="27" font-weight="700" font-family="Arial, sans-serif">64,9% con trabajo</text>
+<text x="774.379301519541" y="873" text-anchor="start" fill="#fff" font-size="23" font-weight="700" font-family="Arial, sans-serif">35,1% en desempleo</text>
+<text x="293" y="911" text-anchor="start" fill="#496177" font-size="18" font-weight="400" font-family="Arial, sans-serif">667 mil transiciones a la fuerza laboral</text>
 <text x="58" y="960" text-anchor="start" fill="#13293b" font-size="30" font-weight="700" font-family="Arial, sans-serif">2025–2026</text>
 <rect x="293" y="921" width="720" height="59" rx="6" fill="#a15235"/>
 <rect x="293" y="921" width="429.6566259840201" height="59" rx="6" fill="#327b8a"/>
 <text x="313" y="960" text-anchor="start" fill="#fff" font-size="27" font-weight="700" font-family="Arial, sans-serif">59,7% con trabajo</text>
 <text x="736.6566259840201" y="960" text-anchor="start" fill="#fff" font-size="23" font-weight="700" font-family="Arial, sans-serif">40,3% en desempleo</text>
+<text x="293" y="998" text-anchor="start" fill="#496177" font-size="18" font-weight="400" font-family="Arial, sans-serif">698 mil transiciones a la fuerza laboral</text>
 <rect x="56" y="1005" width="968" height="208" rx="14" fill="#e6eff1"/>
 <text x="78" y="1063" text-anchor="start" fill="#13293b" font-size="47" font-weight="700" font-family="Arial, sans-serif">36 mil de las 47 mil</text>
 <text x="78" y="1106" text-anchor="start" fill="#13293b" font-size="29" font-weight="700" font-family="Arial, sans-serif">transiciones adicionales al desempleo desde este grupo</text>

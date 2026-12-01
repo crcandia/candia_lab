@@ -12,11 +12,13 @@ image:
 share: false
 ---
 
-{{< figure src="desempleo-chile-para-compartir.png" link="desempleo-chile-para-compartir.png" alt="Chile’s unemployment rate reached 10.0%, compared with 25.4% at ages 15–24. Among 15- to 34-year-olds entering the labor force from study, the share with a job fell from 64.9% to 59.7%. This accounts for about 36,000 of 47,000 additional moves into unemployment from this group." >}}
+{{< figure src="desempleo-chile-para-compartir.png" link="desempleo-chile-para-compartir.png" alt="Chile had 103,000 more unemployed people aged 15 to 34 between 2025 and 2026. Chile’s unemployment rate reached 10.0%, compared with 25.4% at ages 15–24. Among 15- to 34-year-olds entering the labor force from study, the share with a job fell from 64.9% to 59.7%. This accounts for about 36,000 of 47,000 additional moves into unemployment from this group." >}}
 
 {{< article-share >}}
 
-Chile’s unemployment rate reached **10.0%** between August and October 2026. Among 15- to 24-year-olds it was **25.4%**, two and a half times the national rate and back at its level in the same months of 2020. A year earlier, those rates were 8.4% and 20.4%. The [National Employment Survey (ENE) from Chile’s statistics agency, INE](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion) shows how the youth rate has changed over time (**figure 1**) and lets us track what happened to people looking for work.
+**Chile had 103,000 more unemployed young people than a year earlier.** Between August and October 2026, about 498,000 people aged 15 to 34 were out of work and looking for a job, up from 395,000 in the same months of 2025. What changed for people trying to find work?
+
+National unemployment reached **10.0%**, or about 1.04 million people. Among 15- to 24-year-olds, **186,000 were unemployed: 25.4%** of the age group’s labor force, two and a half times the national rate and back at its level in the same months of 2020. A year earlier, those rates were 8.4% and 20.4%. The [National Employment Survey (ENE) from Chile’s statistics agency, INE](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion) shows how the youth rate has changed over time (**figure 1**) and lets us track what happened to people looking for work.
 
 {{< figure src="tasa-joven-historica.svg" alt="Unemployment rate ages 15 to 24, August to October. It rose from 18.4% in 2019 to 25.4% in 2020, fell to 17.3% in 2021, and returned to 25.4% in 2026, up from 20.4% in 2025." caption="**Figure 1.** Unemployment rate for ages 15–24. August–October of each year, 2019–2026. Source: ENE, INE." >}}
 
@@ -24,7 +26,7 @@ The unemployment rate measures the share of the **labor force** that is unemploy
 
 ## Most had worked before
 
-Chile had **103,000 more unemployed people aged 15 to 34** than in August–October 2025. About **94,500 had worked before** and roughly 9,000 were looking for their first job. The rise was larger among 25- to 34-year-olds (62,000) than among 15- to 24-year-olds (41,000). Together, the groups accounted for six in ten of the additional unemployed people nationwide (**figure 2**).
+Of the additional 103,000 young people who were unemployed, **about 94,500 had worked before** and roughly 9,000 were looking for their first job. The rise was larger among 25- to 34-year-olds (62,000) than among 15- to 24-year-olds (41,000). Together, the groups accounted for six in ten of the additional unemployed people nationwide (**figure 2**).
 
 {{< figure src="saldo-por-edad.svg" alt="Net increase in unemployment by age between 2025 and 2026: 41,000 aged 15 to 24, 62,000 aged 25 to 34, 55,000 aged 35 to 54 and 11,000 aged 55 or older." caption="**Figure 2.** Change in the number of unemployed people by age. August–October 2026 versus the same quarter in 2025. Source: ENE, INE." >}}
 
@@ -50,7 +52,7 @@ Start with **1,000 young people outside the labor force for study-related reason
 
 {{< figure src="flujos-estudios.svg" alt="Per 1,000 young people initially outside the labor force for study, 903 were still outside, 63 were employed and 34 were unemployed three months later in 2024–2025. In 2025–2026 the corresponding estimates were 899, 60 and 41." caption="**Figure 6.** Labor market status three months later per 1,000 people aged 15–34 initially outside the labor force for study-related reasons. Each period pools four interview pairs from August–October of the first year to August–October of the next. Bands are on the same scale. Source: ENE, INE." >}}
 
-In both periods, about **one in ten** had moved into work or was looking and available. The outcome for that group changed: **of every 100 who moved into work or a job search, 65 had a job in the earlier period, compared with 60 in the later one**. The estimated fall was 5.2 percentage points (approximate interval: −9.1 to −1.2).
+In both periods, about **one in ten** had moved into work or was looking and available. The outcome for that group changed: **of every 100 who moved into work or a job search, 65 had a job in the earlier period, compared with 60 in the later one**. The estimated fall was 5.2 percentage points (approximate interval: −9.1 to −1.2). The estimated number of moves from being outside the labor force for study into unemployment rose by about **47,000**, to roughly 282,000.
 
 The change accounts for about **36,000 of the 47,000 additional moves into unemployment** from this group, before subtracting moves in the opposite direction. The survey shows where unemployment accumulated. Explaining whether opportunities narrowed or the mix of entrants changed takes data on which jobs opened and who could apply.
 

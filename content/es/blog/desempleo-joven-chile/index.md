@@ -12,11 +12,13 @@ image:
 share: false
 ---
 
-{{< figure src="desempleo-chile-para-compartir.png" link="desempleo-chile-para-compartir.png" alt="En Chile el desempleo llegó al 10,0%, frente al 25,4% de 15 a 24 años. Entre los jóvenes de 15 a 34 años que se incorporaron a la fuerza laboral desde los estudios, la proporción con trabajo cayó de 64,9% a 59,7%. La caída da cuenta de unas 36 mil de las 47 mil transiciones adicionales al desempleo desde ese grupo." >}}
+{{< figure src="desempleo-chile-para-compartir.png" link="desempleo-chile-para-compartir.png" alt="Entre 2025 y 2026, 103 mil jóvenes más de 15 a 34 años estaban en desempleo. En Chile el desempleo llegó al 10,0%, frente al 25,4% de 15 a 24 años. Entre los jóvenes de 15 a 34 años que se incorporaron a la fuerza laboral desde los estudios, la proporción con trabajo cayó de 64,9% a 59,7%. La caída da cuenta de unas 36 mil de las 47 mil transiciones adicionales al desempleo desde ese grupo." >}}
 
 {{< article-share >}}
 
-Entre agosto y octubre de 2026, el desempleo en Chile llegó al **10,0%**. Entre los jóvenes de 15 a 24 años fue **25,4%**, dos veces y media la tasa nacional y el mismo nivel que en esos meses de 2020. Un año antes, las tasas eran 8,4% y 20,4%, respectivamente. La [Encuesta Nacional de Empleo (ENE) del INE](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion) permite seguir la tasa juvenil en el tiempo (**figura 1**) y ver qué ocurrió con quienes buscaban trabajo.
+**Chile tenía 103 mil jóvenes más en desempleo que un año antes.** Entre agosto y octubre de 2026, cerca de 498 mil personas de 15 a 34 años estaban sin trabajo y buscaban uno. En los mismos meses de 2025 eran 395 mil. ¿Qué cambió para quienes trataban de encontrar trabajo?
+
+En el país, el desempleo llegó al **10,0%**: 1,04 millones de personas. Entre los jóvenes de 15 a 24 años, **186 mil estaban en desempleo: un 25,4%** de quienes trabajaban o buscaban trabajo, dos veces y media la tasa nacional y el mismo nivel que en esos meses de 2020. Un año antes, las tasas eran 8,4% y 20,4%, respectivamente. La [Encuesta Nacional de Empleo (ENE) del INE](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion) permite seguir la tasa juvenil en el tiempo (**figura 1**) y ver qué ocurrió con quienes buscaban trabajo.
 
 {{< figure src="tasa-joven-historica.svg" alt="Tasa de desempleo de 15 a 24 años, agosto a octubre. En 2019 era 18,4%, subió a 25,4% en 2020, bajó a 17,3% en 2021 y volvió a 25,4% en 2026, desde 20,4% en 2025." caption="**Figura 1.** Tasa de desempleo de 15 a 24 años. Agosto–octubre de cada año, 2019–2026. Fuente: ENE, INE." >}}
 
@@ -24,7 +26,7 @@ La tasa se calcula sobre la **fuerza laboral**: las personas **con empleo** y la
 
 ## La mayoría ya había trabajado
 
-Chile tenía **103 mil desocupados más de 15 a 34 años** que entre agosto y octubre de 2025. Unos **94.500 ya habían trabajado** y cerca de 9 mil buscaban su primer empleo. El aumento fue mayor entre los 25 y 34 años (62 mil) que entre los 15 y 24 (41 mil). Juntos representaron seis de cada diez desocupados adicionales del país (**figura 2**).
+De esos 103 mil desocupados adicionales, **unos 94.500 ya habían trabajado** y cerca de 9 mil buscaban su primer empleo. El aumento fue mayor entre los 25 y 34 años (62 mil) que entre los 15 y 24 (41 mil). Juntos representaron seis de cada diez desocupados adicionales del país (**figura 2**).
 
 {{< figure src="saldo-por-edad.svg" alt="Aumento neto del número de personas desocupadas por edad entre 2025 y 2026: 41 mil de 15 a 24 años, 62 mil de 25 a 34, 55 mil de 35 a 54 y 11 mil de 55 o más." caption="**Figura 2.** Cambio en el número de personas desocupadas por edad. Agosto–octubre de 2026 respecto del mismo trimestre de 2025. Fuente: ENE, INE." >}}
 
@@ -50,7 +52,7 @@ Imaginemos **1.000 jóvenes que estaban fuera de la fuerza laboral por estudios*
 
 {{< figure src="flujos-estudios.svg" alt="De cada mil jóvenes fuera por estudios, en 2024–2025, 903 seguían fuera de la fuerza laboral, 63 tenían trabajo y 34 estaban en desempleo tres meses después. En 2025–2026 eran 899, 60 y 41, respectivamente." caption="**Figura 6.** Situación tres meses después por cada 1.000 jóvenes de 15 a 34 años inicialmente fuera de la fuerza laboral por estudios. Cada período reúne cuatro pares de entrevistas desde agosto–octubre del año inicial hasta agosto–octubre del siguiente. Las bandas usan la misma escala. Fuente: ENE, INE." >}}
 
-Es decir, en ambos períodos cerca de **uno de cada diez** pasó a tener trabajo o a buscarlo estando disponible. Cambió lo que les pasó a esos jóvenes: **de cada 100 que pasaron a trabajar o a buscar trabajo, antes 65 tenían un puesto; ahora eran 60**. La caída estimada es de 5,2 puntos porcentuales (intervalo aproximado: de −9,1 a −1,2).
+Es decir, en ambos períodos cerca de **uno de cada diez** pasó a tener trabajo o a buscarlo estando disponible. Cambió lo que les pasó a esos jóvenes: **de cada 100 que pasaron a trabajar o a buscar trabajo, antes 65 tenían un puesto; ahora eran 60**. La caída estimada es de 5,2 puntos porcentuales (intervalo aproximado: de −9,1 a −1,2). En números, los pasos de estar fuera por estudios a quedar en desempleo aumentaron en unas **47 mil**, hasta llegar a cerca de 282 mil.
 
 Ese cambio da cuenta de unas **36 mil de las 47 mil transiciones adicionales al desempleo** desde este grupo, antes de restar las que ocurrieron en sentido contrario. La ENE permite identificar en qué paso se acumuló el desempleo. Para distinguir entre menos oportunidades y un cambio en el perfil de quienes empezaron a trabajar o buscar, hay que mirar qué puestos se abrieron y quiénes podían acceder a ellos.
 
