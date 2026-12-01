@@ -14,7 +14,7 @@ share: false
 
 {{< figure src="desempleo-joven-en-dos-datos.png" link="desempleo-joven-en-dos-datos.png" alt="Entre 2025 y 2026, 103 mil jóvenes más de 15 a 34 años estaban en desempleo. En Chile el desempleo llegó al 10,0%, frente al 25,4% de 15 a 24 años. Entre los jóvenes de 15 a 34 años que se incorporaron a la fuerza laboral desde los estudios, la proporción con trabajo cayó de 64,9% a 59,7%. La caída da cuenta de unas 36 mil de las 47 mil transiciones adicionales al desempleo desde ese grupo." >}}
 
-{{< article-share >}}
+{{< article-share instagram="desempleo-joven-en-dos-datos.png" >}}
 
 **Chile tenía 103 mil jóvenes más en desempleo que un año antes.** Entre agosto y octubre de 2026, cerca de 498 mil personas de 15 a 34 años estaban sin trabajo y buscaban uno. En los mismos meses de 2025 eran 395 mil. ¿Se perdieron más empleos o cambió lo que pasaba al buscar uno?
 

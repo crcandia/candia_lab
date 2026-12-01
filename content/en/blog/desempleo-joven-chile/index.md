@@ -14,7 +14,7 @@ share: false
 
 {{< figure src="desempleo-joven-en-dos-datos.png" link="desempleo-joven-en-dos-datos.png" alt="Chile had 103,000 more unemployed people aged 15 to 34 between 2025 and 2026. Chile’s unemployment rate reached 10.0%, compared with 25.4% at ages 15–24. Among 15- to 34-year-olds entering the labor force from study, the share with a job fell from 64.9% to 59.7%. This accounts for about 36,000 of 47,000 additional moves into unemployment from this group." >}}
 
-{{< article-share >}}
+{{< article-share instagram="desempleo-joven-en-dos-datos.png" >}}
 
 **Chile had 103,000 more unemployed young people than a year earlier.** Between August and October 2026, about 498,000 people aged 15 to 34 were out of work and looking for a job, up from 395,000 in the same months of 2025. Did more people lose jobs, or did the search for work change?
 
