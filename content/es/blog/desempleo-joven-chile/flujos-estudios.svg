@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="670" height="594" viewBox="0 0 670 594" role="img" aria-labelledby="title desc"><title id="title">De los estudios al mercado laboral</title><desc id="desc">Estimación por cada 1.000; situación tres meses después.</desc><rect width="670" height="594" fill="#ffffff"/>
-<text x="23" y="37" text-anchor="start" fill="#13293b" font-size="27" font-weight="700" font-family="Arial, sans-serif">De los estudios al mercado laboral</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="923" viewBox="0 0 670 923" role="img" aria-labelledby="title desc"><title id="title">De los estudios al mercado laboral</title><desc id="desc">Estimación por cada 1.000; situación tres meses después.</desc><rect width="670" height="923" fill="#ffffff"/>
+<text x="23" y="37" text-anchor="start" fill="#13293b" font-size="27" font-weight="700" font-family="Arial, sans-serif">A  De los estudios al mercado laboral</text>
 <text x="23" y="63" text-anchor="start" fill="#496177" font-size="15" font-weight="400" font-family="Arial, sans-serif">Estimación por cada 1.000; situación tres meses después.</text>
 <rect x="15" y="84" width="640" height="220" rx="7" fill="#f2f6f9"/>
 <text x="31" y="117" text-anchor="start" fill="#13293b" font-size="23" font-weight="700" font-family="Arial, sans-serif">2024–2025</text>
@@ -41,6 +41,25 @@
 <rect x="355" y="518" width="5" height="4.381434426896833" rx="0" fill="#a15235"/>
 <text x="372" y="525" text-anchor="start" fill="#a15235" font-size="23" font-weight="700" font-family="Arial, sans-serif">41</text>
 <text x="424" y="525" text-anchor="start" fill="#13293b" font-size="14.5" font-weight="700" font-family="Arial, sans-serif">En desempleo</text>
-<text x="23" y="571" text-anchor="start" fill="#496177" font-size="14" font-weight="400" font-family="Arial, sans-serif">Fuente: Encuesta Nacional de Empleo (ENE), INE.</text>
-<text x="646" y="571" text-anchor="end" fill="#496177" font-size="14" font-weight="400" font-family="Arial, sans-serif">Cristian Candia, Ph.D.</text>
+<rect x="15" y="562" width="640" height="309" rx="7" fill="#f2f6f9"/>
+<text x="31" y="599" text-anchor="start" fill="#13293b" font-size="22" font-weight="700" font-family="Arial, sans-serif">B  ¿De dónde salieron las transiciones adicionales?</text>
+<text x="31" y="625" text-anchor="start" fill="#496177" font-size="15" font-weight="400" font-family="Arial, sans-serif">Transiciones adicionales al desempleo desde este grupo, en miles.</text>
+<rect x="31" y="645" width="20.77716840489412" height="23" rx="0" fill="#8b9caf"/>
+<rect x="51.77716840489412" y="645" width="128.80264663246984" height="23" rx="0" fill="#327b8a"/>
+<rect x="180.57981503736397" y="645" width="457.42018496263563" height="23" rx="0" fill="#a15235"/>
+<text x="627" y="662" text-anchor="end" fill="#fff" font-size="15" font-weight="700" font-family="Arial, sans-serif">≈47 mil en total</text>
+<rect x="32" y="692" width="10" height="10" rx="2" fill="#8b9caf"/>
+<text x="51" y="706" text-anchor="start" fill="#13293b" font-size="17" font-weight="700" font-family="Arial, sans-serif">Tamaño del grupo inicial</text>
+<text x="635" y="706" text-anchor="end" fill="#8b9caf" font-size="22" font-weight="700" font-family="Arial, sans-serif">+1,6</text>
+<text x="51" y="727" text-anchor="start" fill="#496177" font-size="14" font-weight="400" font-family="Arial, sans-serif">Intervalo aprox. del 95%: −7,8 a 11,1</text>
+<rect x="32" y="747" width="10" height="10" rx="2" fill="#327b8a"/>
+<text x="51" y="761" text-anchor="start" fill="#13293b" font-size="17" font-weight="700" font-family="Arial, sans-serif">Proporción que pasó a la fuerza laboral</text>
+<text x="635" y="761" text-anchor="end" fill="#327b8a" font-size="22" font-weight="700" font-family="Arial, sans-serif">+10,1</text>
+<text x="51" y="782" text-anchor="start" fill="#496177" font-size="14" font-weight="400" font-family="Arial, sans-serif">Intervalo aprox. del 95%: −10,0 a 32,7</text>
+<rect x="32" y="802" width="10" height="10" rx="2" fill="#a15235"/>
+<text x="51" y="816" text-anchor="start" fill="#13293b" font-size="17" font-weight="700" font-family="Arial, sans-serif">Proporción que quedó en desempleo al entrar</text>
+<text x="635" y="816" text-anchor="end" fill="#a15235" font-size="22" font-weight="700" font-family="Arial, sans-serif">+35,8</text>
+<text x="51" y="837" text-anchor="start" fill="#496177" font-size="14" font-weight="400" font-family="Arial, sans-serif">Intervalo aprox. del 95%: 8,7 a 61,7</text>
+<text x="23" y="900" text-anchor="start" fill="#496177" font-size="14" font-weight="400" font-family="Arial, sans-serif">Fuente: Encuesta Nacional de Empleo (ENE), INE.</text>
+<text x="646" y="900" text-anchor="end" fill="#496177" font-size="14" font-weight="400" font-family="Arial, sans-serif">Cristian Candia, Ph.D.</text>
 </svg>

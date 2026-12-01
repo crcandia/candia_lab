@@ -48,13 +48,13 @@ That second exchange produced **110,000 net moves into unemployment** (approxima
 
 About **74,000 of those 110,000 net moves** involved people who reported study-related reasons at the interview when they were outside the labor force. This group had accounted for about 37,000 net moves in the previous period. What changed?
 
-Start with **1,000 young people outside the labor force for study-related reasons**. In 2024–2025, three months later about **63 had a job**, **34 were unemployed** and 903 were still outside the labor force. In 2025–2026, **60 had a job**, **41 were unemployed** and 899 were still outside (**figure 6**).
+Start with **1,000 young people outside the labor force for study-related reasons**. In 2024–2025, three months later about **63 had a job**, **34 were unemployed** and 903 were still outside the labor force. In 2025–2026, **60 had a job**, **41 were unemployed** and 899 were still outside (**figure 6A**).
 
-{{< figure src="flujos-estudios.svg" alt="Per 1,000 young people initially outside the labor force for study, 903 were still outside, 63 were employed and 34 were unemployed three months later in 2024–2025. In 2025–2026 the corresponding estimates were 899, 60 and 41." caption="**Figure 6.** Labor market status three months later per 1,000 people aged 15–34 initially outside the labor force for study-related reasons. Each period pools four interview pairs from August–October of the first year to August–October of the next. Bands are on the same scale. Source: ENE, INE." >}}
+{{< figure src="flujos-estudios.svg" alt="Per 1,000 young people initially outside the labor force for study, 903 were still outside, 63 were employed and 34 were unemployed three months later in 2024–2025. In 2025–2026 the corresponding estimates were 899, 60 and 41. Of about 47,000 additional moves into unemployment, 1,600 are linked to group size, 10,100 to the share entering the labor force and 35,800 to the unemployed share among entrants." caption="**Figure 6.** (A) Labor market status three months later per 1,000 people aged 15–34 initially outside the labor force for study-related reasons. Each period pools four interview pairs from August–October of the first year to August–October of the next. Bands are on the same scale. (B) Decomposition of the additional moves into unemployment in 2025–2026 versus 2024–2025, in thousands. Source: ENE, INE." >}}
 
 In both periods, about **one in ten** had moved into work or was looking and available. The outcome for that group changed: **of every 100 who moved into work or a job search, 65 had a job in the earlier period, compared with 60 in the later one**. The estimated fall was 5.2 percentage points (approximate interval: −9.1 to −1.2). The estimated number of moves from being outside the labor force for study into unemployment rose by about **47,000**, to roughly 282,000.
 
-The change accounts for about **36,000 of the 47,000 additional moves into unemployment** from this group, before subtracting moves in the opposite direction. The survey shows where unemployment accumulated. Explaining whether opportunities narrowed or the mix of entrants changed takes data on which jobs opened and who could apply.
+The change accounts for about **36,000 of the 47,000 additional moves into unemployment** from this group, before subtracting moves in the opposite direction (**figure 6B**). The survey shows where unemployment accumulated. Explaining whether opportunities narrowed or the mix of entrants changed takes data on which jobs opened and who could apply.
 
 ## What happened to people who were already looking?
 
@@ -93,3 +93,4 @@ The question for Chile is specific: **within the same occupation, are there fewe
 - [INE · National Employment Survey methodology](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/metodologia/espanol/metodolog%C3%ADa-encuesta-nacional-de-empleo-ene-2020.pdf#page=10)
 - [INE · ENE codebook: labor market status](https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/bbdd/libro-de-codigos/codigos-ene-2020.pdf#page=69)
 - [SENCE · SABE report for the third quarter of 2026](https://sence.gob.cl/sites/default/files/sabe_informe_2026_tercer_trimestre.pdf)
+- Cristian Candia · [Where Will Tomorrow’s Experts Come From If We Stop Hiring Juniors?](/blog/de-donde-saldran-los-expertos/)
