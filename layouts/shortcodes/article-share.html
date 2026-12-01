@@ -1,0 +1,9 @@
+{{- $u := .Page.Permalink | urlquery -}}
+{{- $es := eq .Page.Language.Lang "es" -}}
+<nav aria-label="{{ if $es }}Compartir la nota{{ else }}Share this article{{ end }}" style="display:flex;align-items:center;gap:.5rem .7rem;flex-wrap:wrap;margin:.7rem 0 1.8rem;">
+  <strong>{{ if $es }}Compartir:{{ else }}Share:{{ end }}</strong>
+  <a href="{{ printf "https://www.linkedin.com/sharing/share-offsite/?url=%s" $u | safeURL }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  <a href="{{ printf "https://wa.me/?text=%s" $u | safeURL }}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <a href="{{ printf "https://twitter.com/intent/tweet?url=%s" $u | safeURL }}" target="_blank" rel="noopener noreferrer">X</a>
+  <a href="{{ printf "https://www.facebook.com/sharer/sharer.php?u=%s" $u | safeURL }}" target="_blank" rel="noopener noreferrer">Facebook</a>
+</nav>

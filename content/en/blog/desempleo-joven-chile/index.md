@@ -7,7 +7,14 @@ summary: "Unemployment reached 25.4% among 15- to 24-year-olds. The past year’
 tags:
   - Labor Markets
 translationKey: "desempleo-joven-chile"
+image:
+  preview_only: true
+share: false
 ---
+
+{{< figure src="desempleo-chile-para-compartir.png" link="desempleo-chile-para-compartir.png" alt="Chile’s unemployment rate reached 10.0%, compared with 25.4% at ages 15–24. Among 15- to 34-year-olds entering the labor force from study, the share with a job fell from 64.9% to 59.7%. This accounts for about 36,000 of 47,000 additional moves into unemployment from this group." >}}
+
+{{< article-share >}}
 
 Chile’s unemployment rate reached **10.0%** between August and October 2026. Among 15- to 24-year-olds it was **25.4%**, two and a half times the national rate and back at its level in the same months of 2020. A year earlier, those rates were 8.4% and 20.4%. The [National Employment Survey (ENE) from Chile’s statistics agency, INE](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion) shows how the youth rate has changed over time (**figure 1**) and lets us track what happened to people looking for work.
 
@@ -63,7 +70,7 @@ Digital postings rose 1.0%, and mentions of large language models went from 1.9 
 
 The question for Chile is specific: **within the same occupation, are there fewer openings for people with little experience?** Answering it requires comparing experience requirements by occupation across the same job boards and periods. That would take us from seeing where the transition to employment breaks down to understanding what gets in its way.
 
-**[Download the shareable graphic (PNG)](desempleo-chile-para-compartir.png)**
+**Of the 47,000 additional moves into unemployment among young people initially outside the labor force for study, about 36,000 are accounted for by the fall in the share who had a job when they joined the labor force.**
 
 {{< article-details label="Show data and methods" >}}
 

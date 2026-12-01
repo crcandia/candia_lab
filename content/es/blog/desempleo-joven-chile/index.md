@@ -7,7 +7,14 @@ summary: "La tasa entre los 15 y 24 años llegó al 25,4%. El alza del último a
 tags:
   - Mercado Laboral
 translationKey: "desempleo-joven-chile"
+image:
+  preview_only: true
+share: false
 ---
+
+{{< figure src="desempleo-chile-para-compartir.png" link="desempleo-chile-para-compartir.png" alt="En Chile el desempleo llegó al 10,0%, frente al 25,4% de 15 a 24 años. Entre los jóvenes de 15 a 34 años que se incorporaron a la fuerza laboral desde los estudios, la proporción con trabajo cayó de 64,9% a 59,7%. La caída da cuenta de unas 36 mil de las 47 mil transiciones adicionales al desempleo desde ese grupo." >}}
+
+{{< article-share >}}
 
 Entre agosto y octubre de 2026, el desempleo en Chile llegó al **10,0%**. Entre los jóvenes de 15 a 24 años fue **25,4%**, dos veces y media la tasa nacional y el mismo nivel que en esos meses de 2020. Un año antes, las tasas eran 8,4% y 20,4%, respectivamente. La [Encuesta Nacional de Empleo (ENE) del INE](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion) permite seguir la tasa juvenil en el tiempo (**figura 1**) y ver qué ocurrió con quienes buscaban trabajo.
 
@@ -63,7 +70,7 @@ Los avisos para perfiles digitales subieron 1,0% y las menciones a modelos de le
 
 La pregunta para Chile es concreta: **dentro de una misma ocupación, ¿se están abriendo menos puestos para quienes tienen poca experiencia?** Para responderla hace falta comparar requisitos de experiencia por ocupación en los mismos portales y períodos. Es lo que permitiría pasar de saber dónde se traba la entrada al empleo a entender qué está trabando esa entrada.
 
-**[Descargar la gráfica para compartir (PNG)](desempleo-chile-para-compartir.png)**
+**De las 47 mil transiciones adicionales al desempleo entre quienes estaban fuera de la fuerza laboral por estudios, unas 36 mil se explican, en el balance, porque una menor proporción tenía trabajo al incorporarse al mercado laboral.**
 
 {{< article-details label="Ver datos y métodos" >}}
 

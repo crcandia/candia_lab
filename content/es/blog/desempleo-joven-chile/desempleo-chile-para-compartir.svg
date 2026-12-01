@@ -4,7 +4,7 @@
 <text x="54" y="182" text-anchor="start" fill="#13293b" font-size="68" font-weight="700" font-family="Arial, sans-serif">El desempleo subió</text>
 <text x="54" y="256" text-anchor="start" fill="#13293b" font-size="68" font-weight="700" font-family="Arial, sans-serif">más entre los jóvenes</text>
 <text x="56" y="307" text-anchor="start" fill="#496177" font-size="29" font-weight="400" font-family="Arial, sans-serif">Agosto–octubre de cada año · % de la fuerza laboral</text>
-<rect x="56" y="347" width="968" height="391" rx="20" fill="#ffffff"/>
+<rect x="56" y="347" width="968" height="336" rx="20" fill="#ffffff"/>
 <text x="88" y="407" text-anchor="start" fill="#13293b" font-size="33" font-weight="700" font-family="Arial, sans-serif">Nacional</text>
 <text x="88" y="449" text-anchor="start" fill="#496177" font-size="25" font-weight="400" font-family="Arial, sans-serif">2025</text>
 <rect x="176" y="423" width="210.0" height="34" rx="5" fill="#d4dfe7"/>
@@ -19,21 +19,24 @@
 <text x="88" y="644" text-anchor="start" fill="#496177" font-size="25" font-weight="400" font-family="Arial, sans-serif">2026</text>
 <rect x="176" y="618" width="635.0" height="34" rx="5" fill="#327b8a"/>
 <text x="826.0" y="644" text-anchor="start" fill="#13293b" font-size="29" font-weight="700" font-family="Arial, sans-serif">25,4%</text>
-<text x="56" y="796" text-anchor="start" fill="#13293b" font-size="31" font-weight="700" font-family="Arial, sans-serif">Al pasar de los estudios al mercado laboral</text>
-<text x="56" y="834" text-anchor="start" fill="#496177" font-size="24" font-weight="400" font-family="Arial, sans-serif">15 a 34 años · Entre quienes tenían o buscaban trabajo</text>
-<text x="56" y="866" text-anchor="start" fill="#496177" font-size="24" font-weight="400" font-family="Arial, sans-serif">y estaban disponibles tres meses después.</text>
-<text x="58" y="955" text-anchor="start" fill="#13293b" font-size="30" font-weight="700" font-family="Arial, sans-serif">2024–2025</text>
-<rect x="293" y="914" width="720" height="64" rx="6" fill="#a15235"/>
-<rect x="293" y="914" width="467.37930151954095" height="64" rx="6" fill="#327b8a"/>
-<text x="315" y="956" text-anchor="start" fill="#fff" font-size="28" font-weight="700" font-family="Arial, sans-serif">64,9% con trabajo</text>
-<text x="774.379301519541" y="956" text-anchor="start" fill="#fff" font-size="23" font-weight="700" font-family="Arial, sans-serif">35,1% en desempleo</text>
-<text x="58" y="1050" text-anchor="start" fill="#13293b" font-size="30" font-weight="700" font-family="Arial, sans-serif">2025–2026</text>
-<rect x="293" y="1009" width="720" height="64" rx="6" fill="#a15235"/>
-<rect x="293" y="1009" width="429.6566259840201" height="64" rx="6" fill="#327b8a"/>
-<text x="315" y="1051" text-anchor="start" fill="#fff" font-size="28" font-weight="700" font-family="Arial, sans-serif">59,7% con trabajo</text>
-<text x="736.6566259840201" y="1051" text-anchor="start" fill="#fff" font-size="23" font-weight="700" font-family="Arial, sans-serif">40,3% en desempleo</text>
-<text x="56" y="1158" text-anchor="start" fill="#13293b" font-size="26" font-weight="700" font-family="Arial, sans-serif">En ambos períodos, cerca de 1 de cada 10 pasó a la fuerza laboral.</text>
-<text x="56" y="1195" text-anchor="start" fill="#496177" font-size="26" font-weight="400" font-family="Arial, sans-serif">Entre quienes pasaron a ella, una menor proporción tenía trabajo.</text>
+<text x="56" y="732" text-anchor="start" fill="#13293b" font-size="32" font-weight="700" font-family="Arial, sans-serif">Parte del alza se acumuló en el paso de estudiar a trabajar</text>
+<text x="56" y="774" text-anchor="start" fill="#496177" font-size="24" font-weight="400" font-family="Arial, sans-serif">Jóvenes de 15 a 34 años, inicialmente fuera de la fuerza laboral por estudios.</text>
+<text x="56" y="805" text-anchor="start" fill="#496177" font-size="24" font-weight="400" font-family="Arial, sans-serif">Tres meses después: quienes tenían trabajo o buscaban y podían empezar.</text>
+<text x="58" y="878" text-anchor="start" fill="#13293b" font-size="30" font-weight="700" font-family="Arial, sans-serif">2024–2025</text>
+<rect x="293" y="839" width="720" height="59" rx="6" fill="#a15235"/>
+<rect x="293" y="839" width="467.37930151954095" height="59" rx="6" fill="#327b8a"/>
+<text x="313" y="878" text-anchor="start" fill="#fff" font-size="27" font-weight="700" font-family="Arial, sans-serif">64,9% con trabajo</text>
+<text x="774.379301519541" y="878" text-anchor="start" fill="#fff" font-size="23" font-weight="700" font-family="Arial, sans-serif">35,1% en desempleo</text>
+<text x="58" y="960" text-anchor="start" fill="#13293b" font-size="30" font-weight="700" font-family="Arial, sans-serif">2025–2026</text>
+<rect x="293" y="921" width="720" height="59" rx="6" fill="#a15235"/>
+<rect x="293" y="921" width="429.6566259840201" height="59" rx="6" fill="#327b8a"/>
+<text x="313" y="960" text-anchor="start" fill="#fff" font-size="27" font-weight="700" font-family="Arial, sans-serif">59,7% con trabajo</text>
+<text x="736.6566259840201" y="960" text-anchor="start" fill="#fff" font-size="23" font-weight="700" font-family="Arial, sans-serif">40,3% en desempleo</text>
+<rect x="56" y="1005" width="968" height="208" rx="14" fill="#e6eff1"/>
+<text x="78" y="1063" text-anchor="start" fill="#13293b" font-size="47" font-weight="700" font-family="Arial, sans-serif">36 mil de las 47 mil</text>
+<text x="78" y="1106" text-anchor="start" fill="#13293b" font-size="29" font-weight="700" font-family="Arial, sans-serif">transiciones adicionales al desempleo desde este grupo</text>
+<text x="78" y="1149" text-anchor="start" fill="#496177" font-size="25" font-weight="400" font-family="Arial, sans-serif">se explican por la caída de 5,2 puntos en la proporción con trabajo.</text>
+<text x="78" y="1185" text-anchor="start" fill="#496177" font-size="23" font-weight="400" font-family="Arial, sans-serif">En ambos períodos, cerca de 1 de cada 10 pasó a la fuerza laboral.</text>
 <rect x="56" y="1240" width="968" height="2" rx="0" fill="#c1cbd0"/>
 <text x="56" y="1280" text-anchor="start" fill="#496177" font-size="20" font-weight="400" font-family="Arial, sans-serif">Fuente: Encuesta Nacional de Empleo (ENE), INE. Cálculos propios.</text>
 <text x="1024" y="1313" text-anchor="end" fill="#496177" font-size="21" font-weight="400" font-family="Arial, sans-serif">Cristian Candia, Ph.D.</text>
