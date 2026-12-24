@@ -18,3 +18,5 @@ Through this role, he aims to strengthen scientific connections between Chile, L
 [Official Council membership list](https://cssociety.org/about/council/).
 
 [Read the official announcement from Ingeniería UDD on LinkedIn](https://www.linkedin.com/posts/ingenier%C3%ADa-udd_cristian-candia-castro-phd-profesor-e-share-7541200553272430594-22mh/).
+
+[Official Ingeniería UDD announcement on Instagram](https://www.instagram.com/p/DhQpS_2CYLx/).
