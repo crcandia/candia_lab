@@ -52,6 +52,8 @@ organizations:
     url: "https://www.udd.cl/persona/cristian-candia/#!/page=1"
   - name: External Faculty at the Northwestern Institute on Complex Systems, Northwestern University, USA.
     url: "https://www.nico.northwestern.edu/people/external-faculty.html"
+  - name: Miembro del Consejo de la Complex Systems Society (2026–2029).
+    url: "https://cssociety.org/about/council/"
 education:
   courses:
     - course: Postdoctorado en Ciencias Sociales Computacionales, Kellogg School of Management / NICO, Northwestern University (2019–2020)
@@ -68,7 +70,7 @@ highlight_name: true
 ---
 <div style="text-align: justify">
 
-El Dr. Cristian Candia es **Profesor Asociado** del <a href="https://ingenieria.udd.cl/data-science/" target="_blank">Instituto de Data Science</a> de la Facultad de Ingeniería de la <a href="https://www.udd.cl/" target="_blank">Universidad del Desarrollo</a>, Chile, y Director del <a href="https://criss-lab.com/" target="_blank">Computational Research in Social Science Lab (CRiSS-LAB)</a>. Además, es <a href="https://www.nico.northwestern.edu/people/external-faculty.html" target="_blank">External Faculty Member del Northwestern Institute on Complex Systems (NICO), Northwestern University</a>. Entre 2021 y 2024 fue Director del <a href="https://ingenieria.udd.cl/postgrado/magister-en-data-science/" target="_blank">Magíster en Data Science</a> de la Universidad del Desarrollo.
+El Dr. Cristian Candia es **Profesor Asociado** del <a href="https://ingenieria.udd.cl/data-science/" target="_blank">Instituto de Data Science</a> de la Facultad de Ingeniería de la <a href="https://www.udd.cl/" target="_blank">Universidad del Desarrollo</a>, Chile, y Director del <a href="https://criss-lab.com/" target="_blank">Computational Research in Social Science Lab (CRiSS-LAB)</a>. Además, es <a href="https://www.nico.northwestern.edu/people/external-faculty.html" target="_blank">External Faculty Member del Northwestern Institute on Complex Systems (NICO), Northwestern University</a>. Fue elegido miembro del <a href="https://cssociety.org/about/council/" target="_blank">Consejo de la Complex Systems Society (CSS)</a> para el período 2026–2029. Entre 2021 y 2024 fue Director del <a href="https://ingenieria.udd.cl/postgrado/magister-en-data-science/" target="_blank">Magíster en Data Science</a> de la Universidad del Desarrollo.
 
 Cristian es un científico social computacional y emprendedor cuyo trabajo se sitúa en la intersección entre el **comportamiento humano, las ciencias sociales computacionales, la ciencia de redes, los sistemas complejos y la inteligencia artificial**. Su investigación estudia cómo las personas y los grupos recuerdan, cooperan, forman preferencias, aprenden y toman decisiones, y cómo estos procesos individuales escalan hacia resultados colectivos.
 
