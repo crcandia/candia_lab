@@ -18,3 +18,5 @@ Desde este cargo busca fortalecer los vínculos científicos de Chile y América
 [Ver la nómina oficial del Consejo](https://cssociety.org/about/council/).
 
 [Leer la publicación oficial de Ingeniería UDD en LinkedIn](https://www.linkedin.com/posts/ingenier%C3%ADa-udd_cristian-candia-castro-phd-profesor-e-share-7541200553272430594-22mh/).
+
+[Publicación oficial de Ingeniería UDD en Instagram](https://www.instagram.com/p/DhQpS_2CYLx/).
