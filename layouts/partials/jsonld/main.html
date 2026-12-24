@@ -3,7 +3,8 @@
 {{- $summary := .summary -}}
 {{- $labID := "https://criss-lab.com/#organization" -}}
 {{- $personID := "https://crcandia.com/#cristian-candia" -}}
-{{- $person := dict "@type" "Person" "@id" $personID "name" "Cristian Candia" "url" "https://crcandia.com/" "jobTitle" "Associate Professor" "image" "https://crcandia.com/assets/portrait.jpg"
+{{- $portrait := dict "@type" "ImageObject" "@id" "https://crcandia.com/#portrait" "contentUrl" "https://crcandia.com/assets/portrait-1100.webp" "url" "https://crcandia.com/assets/portrait-1100.webp" "caption" "Cristian Candia" -}}
+{{- $person := dict "@type" "Person" "@id" $personID "name" "Cristian Candia" "alternateName" (slice "Cristian Candia Vallejos" "Cristian Esteban Candia Vallejos" "Cristian Candia-Castro Vallejos" "Cristian Candia-Castro" "Cristián Candia" "Dr. Cristian Candia") "honorificPrefix" "Dr." "honorificSuffix" "PhD" "url" "https://crcandia.com/" "jobTitle" "Associate Professor" "image" $portrait
   "sameAs" (slice "https://www.udd.cl/persona/cristian-candia/" "https://orcid.org/0000-0002-9654-543X" "https://scholar.google.com/citations?user=oQ9KiDUAAAAJ&hl=en" "https://www.linkedin.com/in/cristian-candia-castro-ph-d-04040251/" "https://criss-lab.com/author/cristian-candia/")
   "worksFor" (dict "@type" "CollegeOrUniversity" "name" "Universidad del Desarrollo" "url" "https://www.udd.cl/")
   "affiliation" (slice (dict "@id" $labID) (dict "@type" "Organization" "name" "Northwestern Institute on Complex Systems" "url" "https://www.nico.northwestern.edu/people/external-faculty.html"))
@@ -17,7 +18,7 @@
   {{- $website := dict "@type" "WebSite" "@id" "https://criss-lab.com/#website" "name" "CRiSS-LAB" "url" "https://criss-lab.com/" "inLanguage" (slice "en" "es") "publisher" (dict "@id" $labID) -}}
   <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice $website $lab $person) | jsonify | safeJS }}</script>
 {{- else if and (eq $page.Section "authors") (eq $page.Params.superuser true) -}}
-  {{- $profile := dict "@type" "ProfilePage" "@id" (printf "%s#profile" $page.Permalink) "url" $page.Permalink "name" $page.Title "inLanguage" $page.Lang "mainEntity" (merge $person (dict "description" $summary)) -}}
+  {{- $profile := dict "@type" "ProfilePage" "@id" (printf "%s#profile" $page.Permalink) "url" $page.Permalink "name" $page.Title "inLanguage" $page.Lang "primaryImageOfPage" (dict "@id" "https://crcandia.com/#portrait") "mainEntity" (merge $person (dict "description" $summary)) -}}
   <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice $profile $lab) | jsonify | safeJS }}</script>
 {{- else if and $page.IsPage (eq $page.Type "publication") $page.Params.doi -}}
   {{- $source := $page -}}

@@ -14,6 +14,7 @@ name_variants:
   - Cristian Candia-Castro Vallejos
   - Cristian Candia Vallejos
   - Cristian Esteban Candia Vallejos
+  - Cristián Candia
 interests:
   - Ciencias sociales computacionales
   - Memoria colectiva
@@ -74,6 +75,8 @@ highlight_name: true
 <div style="text-align: justify">
 
 El Dr. Cristian Candia es **Profesor Asociado** del <a href="https://ingenieria.udd.cl/data-science/" target="_blank">Instituto de Data Science</a> de la Facultad de Ingeniería de la <a href="https://www.udd.cl/" target="_blank">Universidad del Desarrollo</a>, Chile, y Director del <a href="https://criss-lab.com/" target="_blank">Computational Research in Social Science Lab (CRiSS-LAB)</a>. Además, es <a href="https://www.nico.northwestern.edu/people/external-faculty.html" target="_blank">External Faculty Member del Northwestern Institute on Complex Systems (NICO), Northwestern University</a>. Fue elegido miembro del <a href="https://cssociety.org/about/council/" target="_blank">Consejo de la Complex Systems Society (CSS)</a> para el período 2026–2029. Entre 2021 y 2024 fue Director del <a href="https://ingenieria.udd.cl/postgrado/magister-en-data-science/" target="_blank">Magíster en Data Science</a> de la Universidad del Desarrollo.
+
+Publica y es conocido profesionalmente como **Cristian Candia**. Las variantes de su nombre en registros académicos y públicos incluyen Cristian Candia Vallejos, Cristian Esteban Candia Vallejos, Cristian Candia-Castro Vallejos, Cristian Candia-Castro y Cristián Candia. Su [registro ORCID](https://orcid.org/0000-0002-9654-543X) y [sitio académico personal](https://crcandia.com/es/) identifican al mismo investigador.
 
 Cristian es un científico social computacional y emprendedor cuyo trabajo se sitúa en la intersección entre el **comportamiento humano, las ciencias sociales computacionales, la ciencia de redes, los sistemas complejos y la inteligencia artificial**. Su investigación estudia cómo las personas y los grupos recuerdan, cooperan, forman preferencias, aprenden y toman decisiones, y cómo estos procesos individuales escalan hacia resultados colectivos.
 
