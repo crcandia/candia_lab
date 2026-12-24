@@ -11,6 +11,7 @@ bio: Cristian Candia is a computational social scientist studying human and coll
 name_variants:
   - Cristian Candia
   - Cristian Candia-Castro
+  - Cristian Candia Castro
   - Cristian Candia-Castro Vallejos
   - Cristian Candia Vallejos
   - Cristian Esteban Candia Vallejos
@@ -76,7 +77,7 @@ highlight_name: true
 
 Dr. Cristian Candia is an **Associate Professor** at the <a href="https://ingenieria.udd.cl/data-science/" target="_blank">Data Science Institute</a>, School of Engineering, <a href="https://www.udd.cl/" target="_blank">Universidad del Desarrollo</a>, Chile, and Director of the <a href="https://criss-lab.com/" target="_blank">Computational Research in Social Science Lab (CRiSS-LAB)</a>. He is also an <a href="https://www.nico.northwestern.edu/people/external-faculty.html" target="_blank">External Faculty Member at the Northwestern Institute on Complex Systems (NICO), Northwestern University</a>. He was elected to the <a href="https://cssociety.org/about/council/" target="_blank">Council of the Complex Systems Society (CSS)</a> for the 2026–2029 term. From 2021 to 2024, he served as Director of the <a href="https://ingenieria.udd.cl/postgrado/magister-en-data-science/" target="_blank">Master’s in Data Science</a> at Universidad del Desarrollo.
 
-He publishes and is professionally known as **Cristian Candia**. Variants of his name in academic and public records include Cristian Candia Vallejos, Cristian Esteban Candia Vallejos, Cristian Candia-Castro Vallejos, Cristian Candia-Castro and Cristián Candia. His [ORCID profile](https://orcid.org/0000-0002-9654-543X) and [personal academic website](https://crcandia.com/) identify the same researcher.
+He publishes and is professionally known as **Cristian Candia**. Variants of his name in academic and public records include Cristian Candia Vallejos, Cristian Esteban Candia Vallejos, Cristian Candia-Castro Vallejos, Cristian Candia-Castro, Cristian Candia Castro and Cristián Candia. His [ORCID profile](https://orcid.org/0000-0002-9654-543X) and [personal academic website](https://crcandia.com/) identify the same researcher.
 
 Cristian is a computational social scientist and entrepreneur working at the intersection of **human behavior, computational social science, network science, complex systems, and artificial intelligence**. His research asks how people and groups remember, cooperate, form preferences, learn, and make decisions, and how these individual processes scale into collective outcomes.
 

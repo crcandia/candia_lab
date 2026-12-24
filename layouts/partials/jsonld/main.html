@@ -3,9 +3,10 @@
 {{- $summary := .summary -}}
 {{- $labID := "https://criss-lab.com/#organization" -}}
 {{- $personID := "https://crcandia.com/#cristian-candia" -}}
-{{- $portrait := dict "@type" "ImageObject" "@id" "https://crcandia.com/#portrait" "contentUrl" "https://crcandia.com/assets/portrait-1100.webp" "url" "https://crcandia.com/assets/portrait-1100.webp" "caption" "Cristian Candia" -}}
-{{- $person := dict "@type" "Person" "@id" $personID "name" "Cristian Candia" "alternateName" (slice "Cristian Candia Vallejos" "Cristian Esteban Candia Vallejos" "Cristian Candia-Castro Vallejos" "Cristian Candia-Castro" "Cristián Candia" "Dr. Cristian Candia") "honorificPrefix" "Dr." "honorificSuffix" "PhD" "url" "https://crcandia.com/" "jobTitle" "Associate Professor" "image" $portrait
+{{- $portrait := dict "@type" "ImageObject" "@id" "https://crcandia.com/#portrait" "contentUrl" "https://crcandia.com/assets/portrait-1100.webp" "url" "https://crcandia.com/assets/portrait-1100.webp" "caption" "Cristian Candia" "width" 1100 "height" 1467 -}}
+{{- $person := dict "@type" "Person" "@id" $personID "name" "Cristian Candia" "alternateName" (slice "Cristian Candia Vallejos" "Cristian Esteban Candia Vallejos" "Cristian Candia-Castro Vallejos" "Cristian Candia-Castro" "Cristian Candia Castro" "Cristián Candia" "Dr. Cristian Candia") "honorificPrefix" "Dr." "honorificSuffix" "PhD" "url" "https://crcandia.com/" "jobTitle" "Associate Professor" "image" $portrait
   "sameAs" (slice "https://www.udd.cl/persona/cristian-candia/" "https://orcid.org/0000-0002-9654-543X" "https://scholar.google.com/citations?user=oQ9KiDUAAAAJ&hl=en" "https://www.linkedin.com/in/cristian-candia-castro-ph-d-04040251/" "https://criss-lab.com/author/cristian-candia/")
+  "subjectOf" (slice (dict "@type" "WebPage" "url" "https://www.nico.northwestern.edu/people/external-faculty.html") (dict "@type" "WebPage" "url" "https://nico.northwestern.edu/news-events/events/index.php?eid=580734"))
   "worksFor" (dict "@type" "CollegeOrUniversity" "name" "Universidad del Desarrollo" "url" "https://www.udd.cl/")
   "affiliation" (slice (dict "@id" $labID) (dict "@type" "Organization" "name" "Northwestern Institute on Complex Systems" "url" "https://www.nico.northwestern.edu/people/external-faculty.html"))
   "memberOf" (dict "@type" "Organization" "name" "Complex Systems Society" "url" "https://cssociety.org/about/council/")
