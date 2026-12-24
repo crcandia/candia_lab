@@ -6,7 +6,7 @@ active: true
 headless: true
 weight: 10
 
-title: Estudiamos el comportamiento humano y los sistemas sociales a gran escala.
+title: Sistemas complejos, comportamiento humano e inteligencia artificial.
 subtitle: "CRiSS-LAB combina ciencias sociales computacionales, ciencia de redes, experimentos e inteligencia artificial para entender cómo las personas interactúan, aprenden, recuerdan, cooperan, forman preferencias y toman decisiones."
 
 design:

@@ -2,6 +2,9 @@
 authors:
   - Cristian Candia
 title: Cristian Candia
+summary: "Cristian Candia, PhD, dirige CRiSS-LAB e investiga sistemas complejos, ciencia de redes, comportamiento humano e IA en la Universidad del Desarrollo, Chile."
+seo:
+  title: "Cristian Candia | Director de CRiSS-LAB | Sistemas complejos, comportamiento humano e IA"
 role: Profesor Asociado, Instituto de Data Science, Facultad de Ingeniería, Universidad del Desarrollo, Chile. Director de CRiSS-LAB.
 avatar_filename: avatar.jpeg
 bio: Cristian Candia es científico social computacional y estudia el comportamiento humano y colectivo usando datos a gran escala, ciencia de redes, experimentos e inteligencia artificial.
@@ -49,7 +52,7 @@ social:
     link: https://www.linkedin.com/in/cristian-candia-castro-ph-d-04040251/
 organizations:
   - name: Profesor Asociado en el Instituto de Data Science, Facultad de Ingeniería, Universidad del Desarrollo, Chile.
-    url: "https://www.udd.cl/persona/cristian-candia/#!/page=1"
+    url: "https://www.udd.cl/persona/cristian-candia/"
   - name: External Faculty at the Northwestern Institute on Complex Systems, Northwestern University, USA.
     url: "https://www.nico.northwestern.edu/people/external-faculty.html"
   - name: Miembro del Consejo de la Complex Systems Society (2026–2029).
@@ -84,10 +87,12 @@ Su trabajo ha recibido reconocimiento internacional, incluyendo una **recomendac
 
 Cristian ha liderado y contribuido al desarrollo de plataformas basadas en datos e inteligencia artificial como <a href="https://lixandria.cl/about" target="_blank">Lixandria</a>, <a href="https://discolab.cl/" target="_blank">Discolab</a>, <a href="https://priorizachile.cl/" target="_blank">PriorizaChile</a>, **DYNAMAP** y <a href="https://capybara.cl/" target="_blank">Capybara</a>. Estos proyectos traducen ciencias sociales computacionales en herramientas para educación, convivencia escolar, tecnología cívica, análisis organizacional y apoyo a decisiones.
 
+Visita el [sitio académico personal de Cristian Candia](https://crcandia.com/es/) para conocer sus principales contribuciones científicas, charlas, prensa y participación académica. Este perfil del laboratorio describe su rol como director y vincula el trabajo de su equipo.
+
 </div>
 
 <div>
-<iframe margin="center" width="100%" height="400vh" src="https://www.youtube.com/embed/kYHLZZhG5Wc" title="Sociedad en Base a Datos" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<iframe loading="lazy" margin="center" width="100%" height="400vh" src="https://www.youtube.com/embed/kYHLZZhG5Wc" title="Sociedad en Base a Datos" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
 # Calendario
@@ -101,6 +106,7 @@ Cristian ha liderado y contribuido al desarrollo de plataformas basadas en datos
 
 <div>
   <iframe
+    loading="lazy"
     width="100%"
     height="700"
     src="https://calendar.google.com/calendar/embed?height=800&wkst=2&bgcolor=%23ffffff&ctz=America%2FSantiago&src=Y3JjYW5kaWF2QGdtYWlsLmNvbQ&color=%237986CB&mode=WEEK&showTabs=1&showCalendars=1"

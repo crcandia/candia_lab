@@ -2,6 +2,9 @@
 authors:
   - Cristian Candia
 title: Cristian Candia
+summary: "Cristian Candia, PhD, directs CRiSS-LAB and studies complex systems, network science, human behavior and AI at Universidad del Desarrollo in Chile."
+seo:
+  title: "Cristian Candia | Director, CRiSS-LAB | Network science, human behavior & AI"
 role: Associate Professor, Data Science Institute, School of Engineering, Universidad del Desarrollo, Chile. Director of CRiSS-LAB.
 avatar_filename: avatar.jpeg
 bio: Cristian Candia is a computational social scientist studying human and collective behavior with large-scale data, network science, experiments, and AI.
@@ -49,7 +52,7 @@ social:
     link: https://www.linkedin.com/in/cristian-candia-castro-ph-d-04040251/
 organizations:
   - name: Associate Professor at the Data Science Institute, School of Engineering, Universidad del Desarrollo, Chile.
-    url: "https://www.udd.cl/persona/cristian-candia/#!/page=1"
+    url: "https://www.udd.cl/persona/cristian-candia/"
   - name: External Faculty at the Northwestern Institute on Complex Systems, Northwestern University, USA.
     url: "https://www.nico.northwestern.edu/people/external-faculty.html"
   - name: Council Member, Complex Systems Society (2026–2029).
@@ -84,10 +87,12 @@ His work has received international recognition, including a **Nature Editorial 
 
 Cristian has led and contributed to data- and AI-based platforms including <a href="https://lixandria.cl/about" target="_blank">Lixandria</a>, <a href="https://discolab.cl/" target="_blank">Discolab</a>, <a href="https://priorizachile.cl/" target="_blank">PriorizaChile</a>, **DYNAMAP**, and <a href="https://capybara.cl/" target="_blank">Capybara</a>. These projects translate computational social science into tools for education, school coexistence, civic technology, organizational analysis, and decision support.
 
+Visit [Cristian Candia’s personal academic website](https://crcandia.com/) for a curated overview of his research contributions, public talks, media coverage and academic service. This laboratory profile describes his role as director and links to the work of the research team.
+
 </div>
 
 <div>
-<iframe margin="center" width="100%" height="400vh" src="https://www.youtube.com/embed/kYHLZZhG5Wc" title="Society through Data" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<iframe loading="lazy" margin="center" width="100%" height="400vh" src="https://www.youtube.com/embed/kYHLZZhG5Wc" title="Society through Data" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
 # Calendar
@@ -101,6 +106,7 @@ Cristian has led and contributed to data- and AI-based platforms including <a hr
 
 <div>
   <iframe
+    loading="lazy"
     width="100%"
     height="700"
     src="https://calendar.google.com/calendar/embed?height=800&wkst=2&bgcolor=%23ffffff&ctz=America%2FSantiago&src=Y3JjYW5kaWF2QGdtYWlsLmNvbQ&color=%237986CB&mode=WEEK&showTabs=1&showCalendars=1"
