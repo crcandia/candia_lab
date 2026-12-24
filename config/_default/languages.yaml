@@ -4,101 +4,23 @@
 
 # Default language
 en:
-  languageCode: en-us
+  languageCode: en
   contentDir: content/en
   title: CRiSS-LAB
 
 es:
-  languageCode: es-cl
+  languageCode: es
   contentDir: content/es
   title: CRiSS-LAB Chile
   params:
-    description: CRiSS-LAB estudia cómo las sociedades deciden qué importa. Desarrollamos aproximaciones computacionales a la relevancia colectiva, analizando atención, memoria, preferencias y coordinación en contextos de sobrecarga informativa, plataformas digitales e IA.
+    description: CRiSS-LAB es un laboratorio de sistemas complejos, ciencia de redes, comportamiento humano e inteligencia artificial de la Universidad del Desarrollo, Chile.
     marketing:
       seo:
         site_type: Organization
         local_business_type: 'Research Lab'
         org_name: 'CRiSS-LAB'
-        description: CRiSS-LAB estudia cómo las sociedades deciden qué importa. Desarrollamos aproximaciones computacionales a la relevancia colectiva, analizando atención, memoria, preferencias y coordinación en contextos de sobrecarga informativa, plataformas digitales e IA.
+        description: CRiSS-LAB es un laboratorio de sistemas complejos, ciencia de redes, comportamiento humano e inteligencia artificial de la Universidad del Desarrollo, Chile.
         twitter: 'crcandiav'
-        keywords:
-          - ciencias sociales computacionales
-          - ciencia de redes Chile
-          - inteligencia artificial Chile
-          - inteligencia artificial aplicada
-          - IA aplicada
-          - IA aplicada Chile
-          - IA para negocios
-          - estrategia de IA
-          - laboratorio de investigación Chile
-          - Cristian Candia
-          - Cristian Candia Vallejos
-          - Cristian Candia-Castro
-          - Cristian Candia-Castro Vallejos
-          - Cristian Candia-Castro-Vallejos
-          - Cristian Esteban Candia Vallejos
-          - Cristian Esteban Candia-Castro-Vallejos
-          - Cristian Candia UDD
-          - Cristian Candia Google Scholar
-          - Cristian Candia ORCID
-          - CRiSS-LAB
-          - CRiSSLAB
-          - CRISS LAB
-          - CRiSS Lab
-          - Computational Research in Social Science Lab
-          - CRiSS-LAB Chile
-          - CRiSSLAB Chile
-          - Universidad del Desarrollo
-          - Facultad de Ingeniería UDD
-          - Instituto de Data Science UDD
-          - memoria colectiva
-          - convivencia escolar
-          - prevención del bullying
-          - ciencia de datos
-          - ciencia de redes aplicada
-          - ciencias sociales computacionales aplicadas
-          - científico de datos Chile
-          - científico social computacional
-          - laboratorio ciencia de datos Chile
-          - laboratorio ciencias sociales computacionales Chile
-          - movilidad urbana
-          - inferencia causal
-          - machine learning no supervisado
-          - analítica cultural
-          - música chilena
-          - Ley 21.809
-          - Ley de convivencia escolar Chile
-          - Capybara convivencia escolar
-          - prevención del bullying Chile
-          - clima escolar
-          - analítica de convivencia escolar
-          - IA para convivencia escolar
-          - prevención de violencia escolar
-          - tecnología educativa Chile
-          - FONDECYT Regular 2026
-          - ANID FONDECYT Cristian Candia
-          - SocialRec
-          - Lixandria
-          - Discolab
-          - PriorizaChile
-          - Neural Network Nominate
-          - Best Lightning Talk CCS 2025
-          - detección de fraude
-          - scoring de fraude
-          - IA explicable fraude
-          - analítica de grafos fraude
-          - fraud detection
-          - fraud risk scoring
-          - analítica de riesgo financiero
-          - DYNAMAP
-          - mapas dinámicos
-          - analítica de polarización
-          - mapeo ideológico
-          - mapeo de actores
-          - inteligencia de mercado
-          - analítica de redes organizacionales
-          - tecnología cívica
-          - inteligencia de decisiones
       analytics:
         google_analytics: 'G-SFQPESQQ34'
         baidu_tongji: ''

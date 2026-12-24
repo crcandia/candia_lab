@@ -1,0 +1,52 @@
+{{/* Override only schema generation; preserve theme's post and event schemas. */}}
+{{- $page := .page -}}
+{{- $summary := .summary -}}
+{{- $labID := "https://criss-lab.com/#organization" -}}
+{{- $personID := "https://crcandia.com/#cristian-candia" -}}
+{{- $person := dict "@type" "Person" "@id" $personID "name" "Cristian Candia" "url" "https://crcandia.com/" "jobTitle" "Associate Professor" "image" "https://crcandia.com/assets/portrait.jpg"
+  "sameAs" (slice "https://www.udd.cl/persona/cristian-candia/" "https://orcid.org/0000-0002-9654-543X" "https://scholar.google.com/citations?user=oQ9KiDUAAAAJ&hl=en" "https://www.linkedin.com/in/cristian-candia-castro-ph-d-04040251/" "https://criss-lab.com/author/cristian-candia/")
+  "worksFor" (dict "@type" "CollegeOrUniversity" "name" "Universidad del Desarrollo" "url" "https://www.udd.cl/")
+  "affiliation" (slice (dict "@id" $labID) (dict "@type" "Organization" "name" "Northwestern Institute on Complex Systems" "url" "https://www.nico.northwestern.edu/people/external-faculty.html"))
+  "memberOf" (dict "@type" "Organization" "name" "Complex Systems Society" "url" "https://cssociety.org/about/council/")
+  "knowsAbout" (slice "Complex systems" "Network science" "Computational social science" "Human behavior" "Collective memory" "Artificial intelligence" "Decision-making") -}}
+{{- $lab := dict "@type" "ResearchOrganization" "@id" $labID "name" "CRiSS-LAB" "alternateName" "Computational Research in Social Science Lab" "url" "https://criss-lab.com/" "description" site.Params.marketing.seo.description
+  "parentOrganization" (dict "@type" "CollegeOrUniversity" "name" "Universidad del Desarrollo" "url" "https://www.udd.cl/")
+  "logo" "https://criss-lab.com/about/logo.png" "location" (dict "@type" "Place" "name" "Santiago, Chile")
+  "member" (dict "@id" $personID) -}}
+{{- if $page.IsHome -}}
+  {{- $website := dict "@type" "WebSite" "@id" "https://criss-lab.com/#website" "name" "CRiSS-LAB" "url" "https://criss-lab.com/" "inLanguage" (slice "en" "es") "publisher" (dict "@id" $labID) -}}
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice $website $lab $person) | jsonify | safeJS }}</script>
+{{- else if and (eq $page.Section "authors") (eq $page.Params.superuser true) -}}
+  {{- $profile := dict "@type" "ProfilePage" "@id" (printf "%s#profile" $page.Permalink) "url" $page.Permalink "name" $page.Title "inLanguage" $page.Lang "mainEntity" (merge $person (dict "description" $summary)) -}}
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice $profile $lab) | jsonify | safeJS }}</script>
+{{- else if and $page.IsPage (eq $page.Type "publication") $page.Params.doi -}}
+  {{- $source := $page -}}
+  {{- range $page.AllTranslations -}}
+    {{- if eq .Lang "en" -}}{{- $source = . -}}{{- end -}}
+  {{- end -}}
+  {{- $authors := slice -}}
+  {{- range $source.Params.authors -}}
+    {{- $name := . -}}
+    {{- if eq . "admin" -}}
+      {{- $authors = $authors | append (dict "@type" "Person" "@id" $personID "name" "Cristian Candia" "url" "https://crcandia.com/") -}}
+    {{- else -}}
+      {{- with $source.Site.GetPage (printf "/authors/%s" .) -}}
+        {{- $authors = $authors | append (dict "@type" "Person" "name" .Title "url" .Permalink) -}}
+      {{- else -}}
+        {{- $authors = $authors | append (dict "@type" "Person" "name" $name) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $doi := replaceRE "^https?://(dx\u002e)?doi\u002eorg/" "" $source.Params.doi -}}
+  {{- $article := dict "@type" "ScholarlyArticle" "@id" (printf "https://doi.org/%s" $doi) "headline" $source.Title "name" $source.Title "url" (printf "https://doi.org/%s" $doi) "identifier" (dict "@type" "PropertyValue" "propertyID" "DOI" "value" $doi) "mainEntityOfPage" $page.Permalink "description" $summary "author" $authors -}}
+  {{- if not $source.Date.IsZero -}}{{- $article = merge $article (dict "datePublished" ($source.Date.Format "2006-01-02")) -}}{{- end -}}
+  {{- with $source.Params.publication_short -}}{{- $article = merge $article (dict "isPartOf" (dict "@type" "Periodical" "name" (. | markdownify | plainify))) -}}{{- end -}}
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice $article) | jsonify | safeJS }}</script>
+{{- else if $page.IsPage -}}
+  {{- if or (eq $page.Type "post") (eq $page.Type "publication") (eq $page.Type "project") -}}
+    {{ partial "jsonld/article.html" (dict "page" $page "summary" $summary) }}
+  {{- end -}}
+  {{- if eq $page.Type "event" -}}
+    {{ partial "jsonld/event.html" (dict "page" $page "summary" $summary) }}
+  {{- end -}}
+{{- end -}}

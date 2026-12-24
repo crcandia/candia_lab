@@ -1,0 +1,8 @@
+{{/* The sitemap and site_head use en/es consistently. Default is the English version. */}}
+{{- if not .Params.private -}}
+  {{- range .AllTranslations -}}
+    {{- if eq .Lang "en" }}
+      <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

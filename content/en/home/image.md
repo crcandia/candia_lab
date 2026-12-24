@@ -6,7 +6,7 @@ active: true
 headless: true
 weight: 10
 
-title: Studying human behavior and social systems at scale.
+title: Complex systems, human behavior and artificial intelligence.
 subtitle: "CRiSS-LAB combines computational social science, network science, experiments, and AI to understand how people interact, learn, remember, cooperate, form preferences, and make decisions."
 
 design:
