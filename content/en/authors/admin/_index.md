@@ -8,14 +8,6 @@ seo:
 role: Associate Professor, Data Science Institute, School of Engineering, Universidad del Desarrollo, Chile. Director of CRiSS-LAB.
 avatar_filename: avatar.jpeg
 bio: Cristian Candia is a computational social scientist studying human and collective behavior with large-scale data, network science, experiments, and AI.
-name_variants:
-  - Cristian Candia
-  - Cristian Candia-Castro
-  - Cristian Candia Castro
-  - Cristian Candia-Castro Vallejos
-  - Cristian Candia Vallejos
-  - Cristian Esteban Candia Vallejos
-  - Cristián Candia
 interests:
   - Computational Social Science
   - Collective Memory
@@ -77,8 +69,6 @@ highlight_name: true
 
 Dr. Cristian Candia is an **Associate Professor** at the <a href="https://ingenieria.udd.cl/data-science/" target="_blank">Data Science Institute</a>, School of Engineering, <a href="https://www.udd.cl/" target="_blank">Universidad del Desarrollo</a>, Chile, and Director of the <a href="https://criss-lab.com/" target="_blank">Computational Research in Social Science Lab (CRiSS-LAB)</a>. He is also an <a href="https://www.nico.northwestern.edu/people/external-faculty.html" target="_blank">External Faculty Member at the Northwestern Institute on Complex Systems (NICO), Northwestern University</a>. He was elected to the <a href="https://cssociety.org/about/council/" target="_blank">Council of the Complex Systems Society (CSS)</a> for the 2026–2029 term. From 2021 to 2024, he served as Director of the <a href="https://ingenieria.udd.cl/postgrado/magister-en-data-science/" target="_blank">Master’s in Data Science</a> at Universidad del Desarrollo.
 
-He publishes and is professionally known as **Cristian Candia**. Variants of his name in academic and public records include Cristian Candia Vallejos, Cristian Esteban Candia Vallejos, Cristian Candia-Castro Vallejos, Cristian Candia-Castro, Cristian Candia Castro and Cristián Candia. His [ORCID profile](https://orcid.org/0000-0002-9654-543X) and [personal academic website](https://crcandia.com/) identify the same researcher.
-
 Cristian is a computational social scientist and entrepreneur working at the intersection of **human behavior, computational social science, network science, complex systems, and artificial intelligence**. His research asks how people and groups remember, cooperate, form preferences, learn, and make decisions, and how these individual processes scale into collective outcomes.
 
 A growing line of his work studies the relationship between **AI and human heterogeneity**: when computational models capture human judgments well, when they compress meaningful differences between people, and how preferences, systematic errors, and aggregation can be represented more faithfully. This complements his research on collective memory, political polarization, education, social networks, and decision-making.
@@ -91,7 +81,7 @@ His work has received international recognition, including a **Nature Editorial 
 
 Cristian has led and contributed to data- and AI-based platforms including <a href="https://lixandria.cl/about" target="_blank">Lixandria</a>, <a href="https://discolab.cl/" target="_blank">Discolab</a>, <a href="https://priorizachile.cl/" target="_blank">PriorizaChile</a>, **DYNAMAP**, and <a href="https://capybara.cl/" target="_blank">Capybara</a>. These projects translate computational social science into tools for education, school coexistence, civic technology, organizational analysis, and decision support.
 
-Visit [Cristian Candia’s personal academic website](https://crcandia.com/) for a curated overview of his research contributions, public talks, media coverage and academic service. This laboratory profile describes his role as director and links to the work of the research team.
+Visit [Cristian Candia’s personal academic website](https://crcandia.com/) for a curated overview of his research contributions, public talks, media coverage and academic service. His [ORCID profile](https://orcid.org/0000-0002-9654-543X) provides his academic record. This laboratory profile describes his role as director and links to the work of the research team.
 
 </div>
 
