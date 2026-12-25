@@ -8,14 +8,6 @@ seo:
 role: Profesor Asociado, Instituto de Data Science, Facultad de Ingeniería, Universidad del Desarrollo, Chile. Director de CRiSS-LAB.
 avatar_filename: avatar.jpeg
 bio: Cristian Candia es científico social computacional y estudia el comportamiento humano y colectivo usando datos a gran escala, ciencia de redes, experimentos e inteligencia artificial.
-name_variants:
-  - Cristian Candia
-  - Cristian Candia-Castro
-  - Cristian Candia Castro
-  - Cristian Candia-Castro Vallejos
-  - Cristian Candia Vallejos
-  - Cristian Esteban Candia Vallejos
-  - Cristián Candia
 interests:
   - Ciencias sociales computacionales
   - Memoria colectiva
@@ -77,8 +69,6 @@ highlight_name: true
 
 El Dr. Cristian Candia es **Profesor Asociado** del <a href="https://ingenieria.udd.cl/data-science/" target="_blank">Instituto de Data Science</a> de la Facultad de Ingeniería de la <a href="https://www.udd.cl/" target="_blank">Universidad del Desarrollo</a>, Chile, y Director del <a href="https://criss-lab.com/" target="_blank">Computational Research in Social Science Lab (CRiSS-LAB)</a>. Además, es <a href="https://www.nico.northwestern.edu/people/external-faculty.html" target="_blank">External Faculty Member del Northwestern Institute on Complex Systems (NICO), Northwestern University</a>. Fue elegido miembro del <a href="https://cssociety.org/about/council/" target="_blank">Consejo de la Complex Systems Society (CSS)</a> para el período 2026–2029. Entre 2021 y 2024 fue Director del <a href="https://ingenieria.udd.cl/postgrado/magister-en-data-science/" target="_blank">Magíster en Data Science</a> de la Universidad del Desarrollo.
 
-Publica y es conocido profesionalmente como **Cristian Candia**. Las variantes de su nombre en registros académicos y públicos incluyen Cristian Candia Vallejos, Cristian Esteban Candia Vallejos, Cristian Candia-Castro Vallejos, Cristian Candia-Castro, Cristian Candia Castro y Cristián Candia. Su [registro ORCID](https://orcid.org/0000-0002-9654-543X) y [sitio académico personal](https://crcandia.com/es/) identifican al mismo investigador.
-
 Cristian es un científico social computacional y emprendedor cuyo trabajo se sitúa en la intersección entre el **comportamiento humano, las ciencias sociales computacionales, la ciencia de redes, los sistemas complejos y la inteligencia artificial**. Su investigación estudia cómo las personas y los grupos recuerdan, cooperan, forman preferencias, aprenden y toman decisiones, y cómo estos procesos individuales escalan hacia resultados colectivos.
 
 Una línea creciente de su trabajo estudia la relación entre **IA y heterogeneidad humana**: cuándo los modelos computacionales representan bien los juicios humanos, cuándo comprimen diferencias relevantes entre personas y cómo representar de mejor manera las preferencias, los errores sistemáticos y su agregación. Esta línea complementa su investigación sobre memoria colectiva, polarización política, educación, redes sociales y toma de decisiones.
@@ -91,7 +81,7 @@ Su trabajo ha recibido reconocimiento internacional, incluyendo una **recomendac
 
 Cristian ha liderado y contribuido al desarrollo de plataformas basadas en datos e inteligencia artificial como <a href="https://lixandria.cl/about" target="_blank">Lixandria</a>, <a href="https://discolab.cl/" target="_blank">Discolab</a>, <a href="https://priorizachile.cl/" target="_blank">PriorizaChile</a>, **DYNAMAP** y <a href="https://capybara.cl/" target="_blank">Capybara</a>. Estos proyectos traducen ciencias sociales computacionales en herramientas para educación, convivencia escolar, tecnología cívica, análisis organizacional y apoyo a decisiones.
 
-Visita el [sitio académico personal de Cristian Candia](https://crcandia.com/es/) para conocer sus principales contribuciones científicas, charlas, prensa y participación académica. Este perfil del laboratorio describe su rol como director y vincula el trabajo de su equipo.
+Visita el [sitio académico personal de Cristian Candia](https://crcandia.com/es/) para conocer sus principales contribuciones científicas, charlas, prensa y participación académica. Su [registro ORCID](https://orcid.org/0000-0002-9654-543X) reúne su trayectoria académica. Este perfil del laboratorio describe su rol como director y vincula el trabajo de su equipo.
 
 </div>
 
